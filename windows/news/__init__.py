@@ -1,0 +1,1 @@
+"""windows.news package."""
