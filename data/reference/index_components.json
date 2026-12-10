@@ -1,0 +1,7975 @@
+{
+  "^GSPC": [
+    [
+      "NVDA",
+      "Nvidia",
+      3985462423690.8
+    ],
+    [
+      "AAPL",
+      "Apple Inc.",
+      5072893897425.72
+    ],
+    [
+      "MSFT",
+      "Microsoft",
+      3657400816860.0
+    ],
+    [
+      "AMZN",
+      "Amazon",
+      142345614608.96
+    ],
+    [
+      "GOOGL",
+      "Alphabet Inc. (Class A)",
+      3468137475036.62
+    ],
+    [
+      "GOOG",
+      "Alphabet Inc. (Class C)",
+      142345614608.96
+    ],
+    [
+      "AVGO",
+      "Broadcom",
+      1496771585898.9
+    ],
+    [
+      "META",
+      "Meta Platforms",
+      1527609710384.57
+    ],
+    [
+      "TSLA",
+      "Tesla, Inc.",
+      1523630044089.15
+    ],
+    [
+      "BRK-B",
+      "Berkshire Hathaway",
+      1215989797078.99
+    ],
+    [
+      "WMT",
+      "Walmart",
+      142345614608.96
+    ],
+    [
+      "LLY",
+      "Lilly (Eli)",
+      142345614608.96
+    ],
+    [
+      "JPM",
+      "JPMorgan Chase",
+      142345614608.96
+    ],
+    [
+      "XOM",
+      "ExxonMobil",
+      640029976566.0
+    ],
+    [
+      "JNJ",
+      "Johnson & Johnson",
+      650094107947.19
+    ],
+    [
+      "V",
+      "Visa Inc.",
+      763858529900.86
+    ],
+    [
+      "MA",
+      "Mastercard",
+      553614979909.56
+    ],
+    [
+      "COST",
+      "Costco",
+      486516158706.61
+    ],
+    [
+      "ORCL",
+      "Oracle Corporation",
+      354421051620.73
+    ],
+    [
+      "NFLX",
+      "Netflix",
+      142345614608.96
+    ],
+    [
+      "CVX",
+      "Chevron Corporation",
+      402289968869.77
+    ],
+    [
+      "MU",
+      "Micron Technology",
+      800708220943.72
+    ],
+    [
+      "ABBV",
+      "AbbVie",
+      142345614608.96
+    ],
+    [
+      "PLTR",
+      "Palantir Technologies",
+      383977518927.28
+    ],
+    [
+      "BAC",
+      "Bank of America",
+      332176057337.29
+    ],
+    [
+      "AMD",
+      "Advanced Micro Devices",
+      142345614608.96
+    ],
+    [
+      "PG",
+      "Procter & Gamble",
+      393096035199.43
+    ],
+    [
+      "CAT",
+      "Caterpillar Inc.",
+      250322306890.4
+    ],
+    [
+      "HD",
+      "Home Depot (The)",
+      142345614608.96
+    ],
+    [
+      "KO",
+      "Coca-Cola Company (The)",
+      412466384064.27
+    ],
+    [
+      "CSCO",
+      "Cisco",
+      381628996242.6
+    ],
+    [
+      "GE",
+      "GE Aerospace",
+      331974648231.79
+    ],
+    [
+      "MRK",
+      "Merck & Co.",
+      333966836362.69
+    ],
+    [
+      "AMAT",
+      "Applied Materials",
+      275275141178.42
+    ],
+    [
+      "LRCX",
+      "Lam Research",
+      142345614608.96
+    ],
+    [
+      "MS",
+      "Morgan Stanley",
+      142345614608.96
+    ],
+    [
+      "RTX",
+      "RTX Corporation",
+      142345614608.96
+    ],
+    [
+      "PM",
+      "Philip Morris International",
+      284454652292.5
+    ],
+    [
+      "GS",
+      "Goldman Sachs",
+      237560489842.09
+    ],
+    [
+      "WFC",
+      "Wells Fargo",
+      142345614608.96
+    ],
+    [
+      "UNH",
+      "UnitedHealth Group",
+      301135267073.33
+    ],
+    [
+      "GEV",
+      "GE Vernova",
+      200283788428.52
+    ],
+    [
+      "TMUS",
+      "T-Mobile US",
+      142345614608.96
+    ],
+    [
+      "LIN",
+      "Linde plc",
+      142345614608.96
+    ],
+    [
+      "IBM",
+      "IBM",
+      142345614608.96
+    ],
+    [
+      "INTC",
+      "Intel",
+      142345614608.96
+    ],
+    [
+      "MCD",
+      "McDonald's",
+      195064790992.93
+    ],
+    [
+      "PEP",
+      "PepsiCo",
+      191069937658.58
+    ],
+    [
+      "VZ",
+      "Verizon",
+      192516595869.28
+    ],
+    [
+      "AXP",
+      "American Express",
+      205792410231.48
+    ],
+    [
+      "T",
+      "AT&T",
+      142345614608.96
+    ],
+    [
+      "C",
+      "Citigroup",
+      189272634222.01
+    ],
+    [
+      "KLAC",
+      "KLA Corporation",
+      142345614608.96
+    ],
+    [
+      "NEE",
+      "NextEra Energy",
+      176110791494.72
+    ],
+    [
+      "AMGN",
+      "Amgen",
+      142345614608.96
+    ],
+    [
+      "TMO",
+      "Thermo Fisher Scientific",
+      254944564785.5
+    ],
+    [
+      "ABT",
+      "Abbott Laboratories",
+      178944205686.77
+    ],
+    [
+      "TJX",
+      "TJX Companies",
+      153830094105.5
+    ],
+    [
+      "TXN",
+      "Texas Instruments",
+      266080780546.92
+    ],
+    [
+      "CRM",
+      "Salesforce",
+      152633585525.51
+    ],
+    [
+      "DIS",
+      "Walt Disney Company (The)",
+      205424722436.62
+    ],
+    [
+      "GILD",
+      "Gilead Sciences",
+      211589359620.0
+    ],
+    [
+      "SCHW",
+      "Charles Schwab Corporation",
+      159431336451.47
+    ],
+    [
+      "ISRG",
+      "Intuitive Surgical",
+      142345614608.96
+    ],
+    [
+      "PFE",
+      "Pfizer",
+      156175990109.88
+    ],
+    [
+      "BA",
+      "Boeing",
+      128685945272.93
+    ],
+    [
+      "ANET",
+      "Arista Networks",
+      142345614608.96
+    ],
+    [
+      "APH",
+      "Amphenol",
+      142345614608.96
+    ],
+    [
+      "COP",
+      "ConocoPhillips",
+      156292874071.39
+    ],
+    [
+      "ADI",
+      "Analog Devices",
+      183529169868.75
+    ],
+    [
+      "DE",
+      "Deere & Company",
+      142345614608.96
+    ],
+    [
+      "BLK",
+      "BlackRock",
+      176740696819.0
+    ],
+    [
+      "UBER",
+      "Uber",
+      130824408721.76
+    ],
+    [
+      "UNP",
+      "Union Pacific Corporation",
+      171673011383.08
+    ],
+    [
+      "HON",
+      "Honeywell",
+      70444070627.86
+    ],
+    [
+      "ETN",
+      "Eaton Corporation",
+      142345614608.96
+    ],
+    [
+      "LMT",
+      "Lockheed Martin",
+      132058418600.97
+    ],
+    [
+      "QCOM",
+      "Qualcomm",
+      142345614608.96
+    ],
+    [
+      "WELL",
+      "Welltower",
+      176748618919.47
+    ],
+    [
+      "APP",
+      "AppLovin Corporation",
+      123887926688.9
+    ],
+    [
+      "DHR",
+      "Danaher Corporation",
+      158758766289.31
+    ],
+    [
+      "BKNG",
+      "Booking Holdings",
+      142345614608.96
+    ],
+    [
+      "LOW",
+      "Lowe's",
+      126876755514.22
+    ],
+    [
+      "PANW",
+      "Palo Alto Networks",
+      290166023986.82
+    ],
+    [
+      "SPGI",
+      "S&P Global",
+      131023201522.83
+    ],
+    [
+      "CB",
+      "Chubb Limited",
+      140861151905.2
+    ],
+    [
+      "SYK",
+      "Stryker Corporation",
+      120355458591.05
+    ],
+    [
+      "PLD",
+      "Prologis",
+      142345614608.96
+    ],
+    [
+      "BMY",
+      "Bristol Myers Squibb",
+      122318096438.94
+    ],
+    [
+      "ACN",
+      "Accenture",
+      142345614608.96
+    ],
+    [
+      "INTU",
+      "Intuit",
+      73612826276.49
+    ],
+    [
+      "NEM",
+      "Newmont",
+      142345614608.96
+    ],
+    [
+      "GLW",
+      "Corning Inc.",
+      93298351687.83
+    ],
+    [
+      "PGR",
+      "Progressive Corporation",
+      133078972352.6
+    ],
+    [
+      "PH",
+      "Parker Hannifin",
+      115779554309.54
+    ],
+    [
+      "COF",
+      "Capital One",
+      108281979567.21
+    ],
+    [
+      "VRTX",
+      "Vertex Pharmaceuticals",
+      136540173385.06
+    ],
+    [
+      "MDT",
+      "Medtronic",
+      128834769842.25
+    ],
+    [
+      "NOW",
+      "ServiceNow",
+      95197748506.99
+    ],
+    [
+      "MO",
+      "Altria",
+      142345614608.96
+    ],
+    [
+      "CME",
+      "CME Group",
+      108965809684.53
+    ],
+    [
+      "SO",
+      "Southern Company",
+      108404345120.8
+    ],
+    [
+      "HCA",
+      "HCA Healthcare",
+      100260042515.03
+    ],
+    [
+      "DELL",
+      "Dell Technologies",
+      142345614608.96
+    ],
+    [
+      "MCK",
+      "McKesson Corporation",
+      121047080744.66
+    ],
+    [
+      "SBUX",
+      "Starbucks",
+      142345614608.96
+    ],
+    [
+      "DUK",
+      "Duke Energy",
+      142345614608.96
+    ],
+    [
+      "CMCSA",
+      "Comcast",
+      142345614608.96
+    ],
+    [
+      "CEG",
+      "Constellation Energy",
+      142345614608.96
+    ],
+    [
+      "CRWD",
+      "CrowdStrike",
+      213971665182.66
+    ],
+    [
+      "ADBE",
+      "Adobe Inc.",
+      142345614608.96
+    ],
+    [
+      "VRT",
+      "Vertiv Holdings Co",
+      142345614608.96
+    ],
+    [
+      "NOC",
+      "Northrop Grumman",
+      77018844147.48
+    ],
+    [
+      "EQIX",
+      "Equinix",
+      98928927425.91
+    ],
+    [
+      "SNDK",
+      "Sandisk Corporation",
+      99841600591.04
+    ],
+    [
+      "WDC",
+      "Western Digital",
+      111267591710.25
+    ],
+    [
+      "GD",
+      "General Dynamics",
+      93994613948.97
+    ],
+    [
+      "BSX",
+      "Boston Scientific",
+      61356204141.32
+    ],
+    [
+      "HWM",
+      "Howmet Aerospace",
+      86403670781.77
+    ],
+    [
+      "WM",
+      "Waste Management",
+      142345614608.96
+    ],
+    [
+      "TT",
+      "Trane Technologies",
+      142345614608.96
+    ],
+    [
+      "CVS",
+      "CVS Health",
+      101910121026.52
+    ],
+    [
+      "BX",
+      "Blackstone Inc.",
+      91609487433.14
+    ],
+    [
+      "ICE",
+      "Intercontinental Exchange",
+      96229831326.68
+    ],
+    [
+      "STX",
+      "Seagate Technology",
+      142345614608.96
+    ],
+    [
+      "WMB",
+      "Williams Companies",
+      142345614608.96
+    ],
+    [
+      "MAR",
+      "Marriott International",
+      107026553782.46
+    ],
+    [
+      "FCX",
+      "Freeport-McMoRan",
+      71330668936.42
+    ],
+    [
+      "FDX",
+      "FedEx",
+      72758716141.28
+    ],
+    [
+      "PNC",
+      "PNC Financial Services",
+      86152411031.56
+    ],
+    [
+      "UPS",
+      "United Parcel Service",
+      142345614608.96
+    ],
+    [
+      "MRSH",
+      "Marsh & McLennan Companies, Inc.",
+      98479020024.01
+    ],
+    [
+      "PWR",
+      "Quanta Services",
+      91762381305.0
+    ],
+    [
+      "KKR",
+      "KKR",
+      82629966089.41
+    ],
+    [
+      "BK",
+      "BNY Mellon",
+      142345614608.96
+    ],
+    [
+      "ADP",
+      "Automatic Data Processing",
+      119260766218.91
+    ],
+    [
+      "REGN",
+      "Regeneron Pharmaceuticals",
+      97472709653.93
+    ],
+    [
+      "USB",
+      "U.S. Bancorp",
+      89456768405.49
+    ],
+    [
+      "JCI",
+      "Johnson Controls",
+      82839570127.05
+    ],
+    [
+      "AMT",
+      "American Tower",
+      83157441914.81
+    ],
+    [
+      "SHW",
+      "Sherwin-Williams",
+      84427783816.75
+    ],
+    [
+      "MCO",
+      "Moody's Corporation",
+      82865288936.94
+    ],
+    [
+      "CDNS",
+      "Cadence Design Systems",
+      83446886609.74
+    ],
+    [
+      "SNPS",
+      "Synopsys",
+      81826929604.09
+    ],
+    [
+      "CSX",
+      "CSX Corporation",
+      142345614608.96
+    ],
+    [
+      "ORLY",
+      "O'Reilly Auto Parts",
+      75087804586.35
+    ],
+    [
+      "ABNB",
+      "Airbnb",
+      102208844534.8
+    ],
+    [
+      "MMM",
+      "3M",
+      95305603890.11
+    ],
+    [
+      "CMI",
+      "Cummins",
+      58366109832.76
+    ],
+    [
+      "ECL",
+      "Ecolab",
+      85797901136.45
+    ],
+    [
+      "SLB",
+      "Schlumberger",
+      142345614608.96
+    ],
+    [
+      "RCL",
+      "Royal Caribbean Group",
+      142345614608.96
+    ],
+    [
+      "ITW",
+      "Illinois Tool Works",
+      142345614608.96
+    ],
+    [
+      "EOG",
+      "EOG Resources",
+      75356495217.41
+    ],
+    [
+      "EMR",
+      "Emerson Electric",
+      142345614608.96
+    ],
+    [
+      "MDLZ",
+      "Mondelez International",
+      83861792608.75
+    ],
+    [
+      "KMI",
+      "Kinder Morgan",
+      142345614608.96
+    ],
+    [
+      "MSI",
+      "Motorola Solutions",
+      87605493980.51
+    ],
+    [
+      "VLO",
+      "Valero Energy",
+      142345614608.96
+    ],
+    [
+      "CI",
+      "Cigna",
+      71266900396.45
+    ],
+    [
+      "MNST",
+      "Monster Beverage",
+      142345614608.96
+    ],
+    [
+      "CRH",
+      "CRH plc",
+      142345614608.96
+    ],
+    [
+      "AEP",
+      "American Electric Power",
+      142345614608.96
+    ],
+    [
+      "PSX",
+      "Phillips 66",
+      142345614608.96
+    ],
+    [
+      "MPC",
+      "Marathon Petroleum",
+      142345614608.96
+    ],
+    [
+      "HLT",
+      "Hilton Worldwide",
+      142345614608.96
+    ],
+    [
+      "ROST",
+      "Ross Stores",
+      69334100849.63
+    ],
+    [
+      "AON",
+      "Aon",
+      142345614608.96
+    ],
+    [
+      "NKE",
+      "Nike, Inc.",
+      50144023574.0
+    ],
+    [
+      "WBD",
+      "Warner Bros. Discovery",
+      77595882839.69
+    ],
+    [
+      "CL",
+      "Colgate-Palmolive",
+      77846566080.68
+    ],
+    [
+      "CTAS",
+      "Cintas",
+      88817753893.98
+    ],
+    [
+      "GM",
+      "General Motors",
+      68867374378.86
+    ],
+    [
+      "RSG",
+      "Republic Services",
+      75456196395.32
+    ],
+    [
+      "TDG",
+      "TransDigm Group",
+      142345614608.96
+    ],
+    [
+      "DASH",
+      "DoorDash",
+      70344783667.84
+    ],
+    [
+      "APO",
+      "Apollo Global Management",
+      69045187814.45
+    ],
+    [
+      "APD",
+      "Air Products",
+      142345614608.96
+    ],
+    [
+      "LHX",
+      "L3Harris",
+      47449533131.33
+    ],
+    [
+      "NSC",
+      "Norfolk Southern Railway",
+      142345614608.96
+    ],
+    [
+      "ELV",
+      "Elevance Health",
+      82004010791.65
+    ],
+    [
+      "HOOD",
+      "Robinhood Markets, Inc.",
+      142345614608.96
+    ],
+    [
+      "SRE",
+      "Sempra",
+      142345614608.96
+    ],
+    [
+      "TRV",
+      "Travelers Companies (The)",
+      80894370873.12
+    ],
+    [
+      "OXY",
+      "Occidental Petroleum",
+      52694453824.36
+    ],
+    [
+      "DLR",
+      "Digital Realty",
+      63335537625.91
+    ],
+    [
+      "TEL",
+      "TE Connectivity",
+      61057455158.06
+    ],
+    [
+      "COR",
+      "Cencora",
+      64507216487.2
+    ],
+    [
+      "PCAR",
+      "Paccar",
+      142345614608.96
+    ],
+    [
+      "SPG",
+      "Simon Property Group",
+      73223313173.61
+    ],
+    [
+      "FTNT",
+      "Fortinet",
+      96320451529.41
+    ],
+    [
+      "BKR",
+      "Baker Hughes",
+      45721333806.11
+    ],
+    [
+      "TFC",
+      "Truist Financial",
+      142345614608.96
+    ],
+    [
+      "O",
+      "Realty Income",
+      55718917187.43
+    ],
+    [
+      "AFL",
+      "Aflac",
+      61825882500.0
+    ],
+    [
+      "CIEN",
+      "Ciena Corporation",
+      37540972381.2
+    ],
+    [
+      "CTVA",
+      "Corteva",
+      5405316554.56
+    ],
+    [
+      "OKE",
+      "ONEOK",
+      52730874165.88
+    ],
+    [
+      "AJG",
+      "Arthur J. Gallagher & Co.",
+      142345614608.96
+    ],
+    [
+      "AZO",
+      "AutoZone",
+      142345614608.96
+    ],
+    [
+      "TGT",
+      "Target Corporation",
+      76145437347.68
+    ],
+    [
+      "MPWR",
+      "Monolithic Power Systems",
+      142345614608.96
+    ],
+    [
+      "D",
+      "Dominion Energy",
+      58746219154.89
+    ],
+    [
+      "FANG",
+      "Diamondback Energy",
+      48351869209.25
+    ],
+    [
+      "TRGP",
+      "Targa Resources",
+      59489388272.81
+    ],
+    [
+      "ALL",
+      "Allstate",
+      65643401996.82
+    ],
+    [
+      "FAST",
+      "Fastenal",
+      59728517040.86
+    ],
+    [
+      "LITE",
+      "Lumentum Holdings Inc.",
+      142345614608.96
+    ],
+    [
+      "VST",
+      "Vistra Corp.",
+      42040820315.39
+    ],
+    [
+      "ETR",
+      "Entergy",
+      51261292957.59
+    ],
+    [
+      "GWW",
+      "W. W. Grainger",
+      65077283189.18
+    ],
+    [
+      "EA",
+      "Electronic Arts",
+      52925639106.77
+    ],
+    [
+      "ADSK",
+      "Autodesk",
+      53363970382.69
+    ],
+    [
+      "KEYS",
+      "Keysight Technologies",
+      142345614608.96
+    ],
+    [
+      "ZTS",
+      "Zoetis",
+      32480913783.16
+    ],
+    [
+      "EXC",
+      "Exelon",
+      47656991600.74
+    ],
+    [
+      "NXPI",
+      "NXP Semiconductors",
+      64533126209.96
+    ],
+    [
+      "XEL",
+      "Xcel Energy",
+      142345614608.96
+    ],
+    [
+      "CAH",
+      "Cardinal Health",
+      62862236342.5
+    ],
+    [
+      "AME",
+      "Ametek",
+      142345614608.96
+    ],
+    [
+      "FIX",
+      "Comfort Systems USA, Inc.",
+      142345614608.96
+    ],
+    [
+      "NDAQ",
+      "Nasdaq, Inc.",
+      142345614608.96
+    ],
+    [
+      "TER",
+      "Teradyne",
+      142345614608.96
+    ],
+    [
+      "PSA",
+      "Public Storage",
+      61748025078.24
+    ],
+    [
+      "CARR",
+      "Carrier Global",
+      142345614608.96
+    ],
+    [
+      "COIN",
+      "Coinbase Global",
+      28800964286.84
+    ],
+    [
+      "EW",
+      "Edwards Lifesciences",
+      142345614608.96
+    ],
+    [
+      "F",
+      "Ford Motor Company",
+      46520981955.61
+    ],
+    [
+      "IDXX",
+      "Idexx Laboratories",
+      54127741319.09
+    ],
+    [
+      "URI",
+      "United Rentals",
+      142345614608.96
+    ],
+    [
+      "MET",
+      "MetLife",
+      62039809124.1
+    ],
+    [
+      "COHR",
+      "Coherent, Inc.",
+      142345614608.96
+    ],
+    [
+      "CVNA",
+      "Carvana Co.",
+      74812108424.94
+    ],
+    [
+      "GRMN",
+      "Garmin",
+      142345614608.96
+    ],
+    [
+      "BDX",
+      "Becton Dickinson",
+      58683012857.01
+    ],
+    [
+      "KR",
+      "Kroger",
+      39658032106.17
+    ],
+    [
+      "DAL",
+      "Delta Air Lines",
+      55488327719.85
+    ],
+    [
+      "YUM",
+      "Yum! Brands",
+      142345614608.96
+    ],
+    [
+      "WAB",
+      "Wabtec",
+      47657556718.54
+    ],
+    [
+      "DDOG",
+      "Datadog",
+      61023412498.44
+    ],
+    [
+      "FITB",
+      "Fifth Third Bancorp",
+      45860022573.75
+    ],
+    [
+      "HSY",
+      "Hershey Company (The)",
+      34681175435.17
+    ],
+    [
+      "CMG",
+      "Chipotle Mexican Grill",
+      142345614608.96
+    ],
+    [
+      "PYPL",
+      "PayPal",
+      45885565775.75
+    ],
+    [
+      "ODFL",
+      "Old Dominion",
+      142345614608.96
+    ],
+    [
+      "EBAY",
+      "eBay",
+      142345614608.96
+    ],
+    [
+      "ED",
+      "Consolidated Edison",
+      142345614608.96
+    ],
+    [
+      "PEG",
+      "Public Service Enterprise Group",
+      37144384785.61
+    ],
+    [
+      "AIG",
+      "American International Group",
+      41765434745.96
+    ],
+    [
+      "ROK",
+      "Rockwell Automation",
+      142345614608.96
+    ],
+    [
+      "AMP",
+      "Ameriprise Financial",
+      42888832926.57
+    ],
+    [
+      "CBRE",
+      "CBRE Group",
+      37286832749.73
+    ],
+    [
+      "DHI",
+      "D. R. Horton",
+      142345614608.96
+    ],
+    [
+      "MSCI",
+      "MSCI",
+      44876261047.36
+    ],
+    [
+      "NUE",
+      "Nucor",
+      55819896149.6
+    ],
+    [
+      "EQT",
+      "EQT Corporation",
+      30289102158.34
+    ],
+    [
+      "VTR",
+      "Ventas",
+      46012629329.68
+    ],
+    [
+      "PCG",
+      "PG&E Corporation",
+      31010210050.21
+    ],
+    [
+      "WEC",
+      "WEC Energy Group",
+      38584219943.52
+    ],
+    [
+      "HIG",
+      "Hartford (The)",
+      142345614608.96
+    ],
+    [
+      "TTWO",
+      "Take-Two Interactive",
+      39195015961.95
+    ],
+    [
+      "ROP",
+      "Roper Technologies",
+      45371559701.35
+    ],
+    [
+      "XYZ",
+      "Block, Inc.",
+      44275189988.6
+    ],
+    [
+      "CCL",
+      "Carnival",
+      37528068495.22
+    ],
+    [
+      "LYV",
+      "Live Nation Entertainment",
+      142345614608.96
+    ],
+    [
+      "LVS",
+      "Las Vegas Sands",
+      142345614608.96
+    ],
+    [
+      "VMC",
+      "Vulcan Materials Company",
+      36187992130.43
+    ],
+    [
+      "KDP",
+      "Keurig Dr Pepper",
+      50580400487.98
+    ],
+    [
+      "CCI",
+      "Crown Castle",
+      142345614608.96
+    ],
+    [
+      "STT",
+      "State Street Corporation",
+      43872584433.75
+    ],
+    [
+      "MLM",
+      "Martin Marietta Materials",
+      37074777241.72
+    ],
+    [
+      "MCHP",
+      "Microchip Technology",
+      33317371109.28
+    ],
+    [
+      "ADM",
+      "Archer Daniels Midland",
+      32110268465.2
+    ],
+    [
+      "AXON",
+      "Axon Enterprise",
+      25048702708.23
+    ],
+    [
+      "SATS",
+      "EchoStar Corporation",
+      142345614608.96
+    ],
+    [
+      "ACGL",
+      "Arch Capital Group",
+      35361816355.6
+    ],
+    [
+      "SYY",
+      "Sysco",
+      39529343209.09
+    ],
+    [
+      "PRU",
+      "Prudential Financial",
+      142345614608.96
+    ],
+    [
+      "WDAY",
+      "Workday, Inc.",
+      42435280441.28
+    ],
+    [
+      "EME",
+      "EMCOR Group, Inc.",
+      142345614608.96
+    ],
+    [
+      "RMD",
+      "ResMed",
+      142345614608.96
+    ],
+    [
+      "PAYX",
+      "Paychex",
+      40062042757.33
+    ],
+    [
+      "KVUE",
+      "Kenvue",
+      142345614608.96
+    ],
+    [
+      "GEHC",
+      "GE HealthCare",
+      36763325934.76
+    ],
+    [
+      "TPL",
+      "Texas Pacific Land Corporation",
+      17800296947.0
+    ],
+    [
+      "A",
+      "Agilent Technologies",
+      142345614608.96
+    ],
+    [
+      "CPRT",
+      "Copart",
+      29292073643.37
+    ],
+    [
+      "HBAN",
+      "Huntington Bancshares",
+      142345614608.96
+    ],
+    [
+      "KMB",
+      "Kimberly-Clark",
+      66105105573.2
+    ],
+    [
+      "HAL",
+      "Halliburton",
+      142345614608.96
+    ],
+    [
+      "HPE",
+      "Hewlett Packard Enterprise",
+      142345614608.96
+    ],
+    [
+      "IR",
+      "Ingersoll Rand",
+      31850601324.87
+    ],
+    [
+      "MTB",
+      "M&T Bank",
+      30350726898.25
+    ],
+    [
+      "NRG",
+      "NRG Energy",
+      142345614608.96
+    ],
+    [
+      "IRM",
+      "Iron Mountain",
+      142345614608.96
+    ],
+    [
+      "ATO",
+      "Atmos Energy",
+      142345614608.96
+    ],
+    [
+      "DVN",
+      "Devon Energy",
+      46671301864.03
+    ],
+    [
+      "AEE",
+      "Ameren",
+      31241317683.59
+    ],
+    [
+      "DTE",
+      "DTE Energy",
+      28547484801.29
+    ],
+    [
+      "IBKR",
+      "Interactive Brokers Group",
+      34648848062.64
+    ],
+    [
+      "UAL",
+      "United Airlines Holdings",
+      35319267208.8
+    ],
+    [
+      "OTIS",
+      "Otis Worldwide",
+      29394658360.18
+    ],
+    [
+      "FISV",
+      "Fiserv, Inc.",
+      142345614608.96
+    ],
+    [
+      "CTSH",
+      "Cognizant",
+      26182571855.83
+    ],
+    [
+      "XYL",
+      "Xylem Inc.",
+      22188121776.0
+    ],
+    [
+      "VICI",
+      "Vici Properties",
+      26602227541.43
+    ],
+    [
+      "CBOE",
+      "Cboe Global Markets",
+      37002805848.37
+    ],
+    [
+      "FE",
+      "FirstEnergy",
+      27520589438.19
+    ],
+    [
+      "WAT",
+      "Waters Corporation",
+      142345614608.96
+    ],
+    [
+      "DOW",
+      "Dow Inc.",
+      142345614608.96
+    ],
+    [
+      "TPR",
+      "Tapestry, Inc.",
+      142345614608.96
+    ],
+    [
+      "PPL",
+      "PPL Corporation",
+      26496724014.3
+    ],
+    [
+      "JBL",
+      "Jabil",
+      24944536178.46
+    ],
+    [
+      "IQV",
+      "IQVIA",
+      142345614608.96
+    ],
+    [
+      "EXPE",
+      "Expedia Group",
+      28393803631.93
+    ],
+    [
+      "RJF",
+      "Raymond James Financial",
+      30737476509.2
+    ],
+    [
+      "EIX",
+      "Edison International",
+      24018417630.25
+    ],
+    [
+      "CNP",
+      "CenterPoint Energy",
+      26342836655.06
+    ],
+    [
+      "TDY",
+      "Teledyne Technologies",
+      142345614608.96
+    ],
+    [
+      "DOV",
+      "Dover Corporation",
+      142345614608.96
+    ],
+    [
+      "EXR",
+      "Extra Space Storage",
+      32804495456.09
+    ],
+    [
+      "WTW",
+      "Willis Towers Watson",
+      142345614608.96
+    ],
+    [
+      "BIIB",
+      "Biogen",
+      37946928183.22
+    ],
+    [
+      "CHTR",
+      "Charter Communications",
+      14640983740.75
+    ],
+    [
+      "STLD",
+      "Steel Dynamics",
+      30650713405.86
+    ],
+    [
+      "AWK",
+      "American Water Works",
+      29320151285.15
+    ],
+    [
+      "KHC",
+      "Kraft Heinz",
+      29714106996.19
+    ],
+    [
+      "ROL",
+      "Rollins, Inc.",
+      18246987462.27
+    ],
+    [
+      "VRSK",
+      "Verisk Analytics",
+      25645738092.27
+    ],
+    [
+      "DG",
+      "Dollar General",
+      29602359266.35
+    ],
+    [
+      "HUBB",
+      "Hubbell Incorporated",
+      22968446479.7
+    ],
+    [
+      "EL",
+      "Est\u00c3\u00a9e Lauder Companies (The)",
+      142345614608.96
+    ],
+    [
+      "ES",
+      "Eversource Energy",
+      26913410023.78
+    ],
+    [
+      "STZ",
+      "Constellation Brands",
+      23322483239.84
+    ],
+    [
+      "EXE",
+      "Expand Energy",
+      18659044356.37
+    ],
+    [
+      "CTRA",
+      "Coterra",
+      142345614608.96
+    ],
+    [
+      "NTRS",
+      "Northern Trust",
+      30235806975.82
+    ],
+    [
+      "CFG",
+      "Citizens Financial Group",
+      142345614608.96
+    ],
+    [
+      "MTD",
+      "Mettler Toledo",
+      34321292024.08
+    ],
+    [
+      "FICO",
+      "Fair Isaac",
+      15465894470.15
+    ],
+    [
+      "LYB",
+      "LyondellBasell",
+      17694294773.59
+    ],
+    [
+      "ARES",
+      "Ares Management Corporation",
+      29566593117.56
+    ],
+    [
+      "BG",
+      "Bunge Global",
+      17671464049.03
+    ],
+    [
+      "WRB",
+      "W. R. Berkley Corporation",
+      28941079517.29
+    ],
+    [
+      "Q",
+      "Qnity Electronics",
+      23973092015.19
+    ],
+    [
+      "ON",
+      "ON Semiconductor",
+      25992524023.73
+    ],
+    [
+      "CINF",
+      "Cincinnati Financial",
+      142345614608.96
+    ],
+    [
+      "FIS",
+      "Fidelity National Information Services",
+      142345614608.96
+    ],
+    [
+      "DXCM",
+      "Dexcom",
+      30738614308.35
+    ],
+    [
+      "TSCO",
+      "Tractor Supply",
+      19482813375.04
+    ],
+    [
+      "CMS",
+      "CMS Energy",
+      22072970133.44
+    ],
+    [
+      "PPG",
+      "PPG Industries",
+      26644958606.72
+    ],
+    [
+      "SYF",
+      "Synchrony Financial",
+      142345614608.96
+    ],
+    [
+      "AVB",
+      "AvalonBay Communities",
+      26283393069.78
+    ],
+    [
+      "ULTA",
+      "Ulta Beauty",
+      26724275359.53
+    ],
+    [
+      "VRSN",
+      "Verisign",
+      28161316094.97
+    ],
+    [
+      "DRI",
+      "Darden Restaurants",
+      26279777121.88
+    ],
+    [
+      "PHM",
+      "PulteGroup",
+      23266724725.7
+    ],
+    [
+      "RF",
+      "Regions Financial Corporation",
+      23131090015.0
+    ],
+    [
+      "NI",
+      "NiSource",
+      21580293008.69
+    ],
+    [
+      "TSN",
+      "Tyson Foods",
+      21688174212.56
+    ],
+    [
+      "LH",
+      "LabCorp",
+      142345614608.96
+    ],
+    [
+      "BRO",
+      "Brown & Brown",
+      24123947836.64
+    ],
+    [
+      "EQR",
+      "Equity Residential",
+      23867451450.15
+    ],
+    [
+      "CHD",
+      "Church & Dwight",
+      26168874253.52
+    ],
+    [
+      "EFX",
+      "Equifax",
+      21005752261.95
+    ],
+    [
+      "DGX",
+      "Quest Diagnostics",
+      28948217950.56
+    ],
+    [
+      "DLTR",
+      "Dollar Tree",
+      142345614608.96
+    ],
+    [
+      "LEN",
+      "Lennar",
+      142345614608.96
+    ],
+    [
+      "VLTO",
+      "Veralto",
+      28637243733.92
+    ],
+    [
+      "STE",
+      "Steris",
+      24947764863.82
+    ],
+    [
+      "KEY",
+      "KeyCorp",
+      20929518699.32
+    ],
+    [
+      "L",
+      "Loews Corporation",
+      142345614608.96
+    ],
+    [
+      "ALB",
+      "Albemarle Corporation",
+      9745253546.5
+    ],
+    [
+      "OMC",
+      "Omnicom Group",
+      142345614608.96
+    ],
+    [
+      "FSLR",
+      "First Solar",
+      15749212924.83
+    ],
+    [
+      "WSM",
+      "Williams-Sonoma",
+      24833423281.62
+    ],
+    [
+      "RL",
+      "Ralph Lauren Corporation",
+      22771297965.63
+    ],
+    [
+      "HUM",
+      "Humana",
+      46081214080.34
+    ],
+    [
+      "SW",
+      "Smurfit WestRock",
+      20745041500.62
+    ],
+    [
+      "NTAP",
+      "NetApp",
+      142345614608.96
+    ],
+    [
+      "MRNA",
+      "Moderna",
+      85812017118.88
+    ],
+    [
+      "JBHT",
+      "J.B. Hunt",
+      142345614608.96
+    ],
+    [
+      "CHRW",
+      "C.H. Robinson",
+      15903713037.63
+    ],
+    [
+      "GIS",
+      "General Mills",
+      18751477976.91
+    ],
+    [
+      "TROW",
+      "T. Rowe Price",
+      22151763686.14
+    ],
+    [
+      "CPAY",
+      "Corpay",
+      28122653930.38
+    ],
+    [
+      "CF",
+      "CF Industries",
+      142345614608.96
+    ],
+    [
+      "LDOS",
+      "Leidos",
+      142345614608.96
+    ],
+    [
+      "PFG",
+      "Principal Financial Group",
+      22864451214.97
+    ],
+    [
+      "IP",
+      "International Paper",
+      142345614608.96
+    ],
+    [
+      "DD",
+      "DuPont",
+      142345614608.96
+    ],
+    [
+      "EVRG",
+      "Evergy",
+      142345614608.96
+    ],
+    [
+      "BR",
+      "Broadridge Financial Solutions",
+      142345614608.96
+    ],
+    [
+      "SNA",
+      "Snap-on",
+      18472787226.15
+    ],
+    [
+      "PKG",
+      "Packaging Corporation of America",
+      21192056119.84
+    ],
+    [
+      "EXPD",
+      "Expeditors International",
+      142345614608.96
+    ],
+    [
+      "INCY",
+      "Incyte",
+      142345614608.96
+    ],
+    [
+      "LUV",
+      "Southwest Airlines",
+      22262220816.26
+    ],
+    [
+      "GPN",
+      "Global Payments",
+      24206237863.74
+    ],
+    [
+      "IFF",
+      "International Flavors & Fragrances",
+      20742413795.16
+    ],
+    [
+      "LNT",
+      "Alliant Energy",
+      18801125599.42
+    ],
+    [
+      "AMCR",
+      "Amcor",
+      20071813264.57
+    ],
+    [
+      "NVR",
+      "NVR, Inc.",
+      14718227969.05
+    ],
+    [
+      "SBAC",
+      "SBA Communications",
+      142345614608.96
+    ],
+    [
+      "WST",
+      "West Pharmaceutical Services",
+      142345614608.96
+    ],
+    [
+      "ZBH",
+      "Zimmer Biomet",
+      20057127685.55
+    ],
+    [
+      "WY",
+      "Weyerhaeuser",
+      142345614608.96
+    ],
+    [
+      "HPQ",
+      "HP Inc.",
+      142345614608.96
+    ],
+    [
+      "LULU",
+      "Lululemon Athletica",
+      12118872597.05
+    ],
+    [
+      "FTV",
+      "Fortive",
+      19564171092.05
+    ],
+    [
+      "PTC",
+      "PTC Inc.",
+      21292098184.0
+    ],
+    [
+      "CSGP",
+      "CoStar Group",
+      12150587612.56
+    ],
+    [
+      "HOLX",
+      "Hologic",
+      142345614608.96
+    ],
+    [
+      "AKAM",
+      "Akamai Technologies",
+      12868127169.56
+    ],
+    [
+      "FFIV",
+      "F5, Inc.",
+      18291857008.78
+    ],
+    [
+      "CNC",
+      "Centene Corporation",
+      142345614608.96
+    ],
+    [
+      "LII",
+      "Lennox International",
+      11675679501.09
+    ],
+    [
+      "BALL",
+      "Ball Corporation",
+      16801819830.45
+    ],
+    [
+      "TKO",
+      "TKO Group Holdings",
+      13411584323.13
+    ],
+    [
+      "VTRS",
+      "Viatris",
+      142345614608.96
+    ],
+    [
+      "CDW",
+      "CDW",
+      142345614608.96
+    ],
+    [
+      "ESS",
+      "Essex Property Trust",
+      17521678327.15
+    ],
+    [
+      "TRMB",
+      "Trimble Inc.",
+      12294302388.49
+    ],
+    [
+      "TXT",
+      "Textron",
+      13811180081.08
+    ],
+    [
+      "INVH",
+      "Invitation Homes",
+      142345614608.96
+    ],
+    [
+      "KIM",
+      "Kimco Realty",
+      16917879784.14
+    ],
+    [
+      "NDSN",
+      "Nordson Corporation",
+      17976281835.3
+    ],
+    [
+      "J",
+      "Jacobs Solutions",
+      142345614608.96
+    ],
+    [
+      "HII",
+      "Huntington Ingalls Industries",
+      11292594902.82
+    ],
+    [
+      "PODD",
+      "Insulet Corporation",
+      9281151377.22
+    ],
+    [
+      "GPC",
+      "Genuine Parts Company",
+      16580984841.34
+    ],
+    [
+      "TYL",
+      "Tyler Technologies",
+      142345614608.96
+    ],
+    [
+      "APA",
+      "APA Corporation",
+      14793410041.39
+    ],
+    [
+      "MAA",
+      "Mid-America Apartment Communities",
+      142345614608.96
+    ],
+    [
+      "DECK",
+      "Deckers Brands",
+      142345614608.96
+    ],
+    [
+      "PNR",
+      "Pentair",
+      11166248848.86
+    ],
+    [
+      "IEX",
+      "IDEX Corporation",
+      142345614608.96
+    ],
+    [
+      "REG",
+      "Regency Centers",
+      142345614608.96
+    ],
+    [
+      "SMCI",
+      "Supermicro",
+      142345614608.96
+    ],
+    [
+      "COO",
+      "Cooper Companies (The)",
+      142345614608.96
+    ],
+    [
+      "BBY",
+      "Best Buy",
+      20343586706.0
+    ],
+    [
+      "MKC",
+      "McCormick & Company",
+      142345614608.96
+    ],
+    [
+      "AVY",
+      "Avery Dennison",
+      13979432700.52
+    ],
+    [
+      "HST",
+      "Host Hotels & Resorts",
+      16950760841.8
+    ],
+    [
+      "EG",
+      "Everest Group",
+      15673261494.94
+    ],
+    [
+      "ERIE",
+      "Erie Indemnity",
+      142345614608.96
+    ],
+    [
+      "HAS",
+      "Hasbro",
+      15878599558.44
+    ],
+    [
+      "ALLE",
+      "Allegion",
+      15958673757.13
+    ],
+    [
+      "APTV",
+      "Aptiv",
+      7674124074.45
+    ],
+    [
+      "CLX",
+      "Clorox",
+      12612655471.5
+    ],
+    [
+      "HRL",
+      "Hormel Foods",
+      142345614608.96
+    ],
+    [
+      "BEN",
+      "Franklin Resources",
+      17184124374.39
+    ],
+    [
+      "MAS",
+      "Masco",
+      16414289414.59
+    ],
+    [
+      "ALGN",
+      "Align Technology",
+      11443573484.77
+    ],
+    [
+      "BF-B",
+      "Brown\u00e2\u0080\u0093Forman",
+      13229056724.94
+    ],
+    [
+      "DPZ",
+      "Domino's",
+      11686323894.0
+    ],
+    [
+      "PNW",
+      "Pinnacle West",
+      142345614608.96
+    ],
+    [
+      "FOX",
+      "Fox Corporation (Class B)",
+      24181875836.96
+    ],
+    [
+      "FOXA",
+      "Fox Corporation (Class A)",
+      142345614608.96
+    ],
+    [
+      "GNRC",
+      "Generac",
+      12077994064.5
+    ],
+    [
+      "DOC",
+      "Healthpeak Properties",
+      13797770635.34
+    ],
+    [
+      "GEN",
+      "Gen Digital",
+      17822013986.36
+    ],
+    [
+      "JKHY",
+      "Jack Henry & Associates",
+      11947963185.12
+    ],
+    [
+      "SOLV",
+      "Solventum",
+      14514319263.13
+    ],
+    [
+      "IT",
+      "Gartner",
+      11090332165.3
+    ],
+    [
+      "SWK",
+      "Stanley Black & Decker",
+      16466619749.59
+    ],
+    [
+      "UDR",
+      "UDR, Inc.",
+      142345614608.96
+    ],
+    [
+      "GDDY",
+      "GoDaddy",
+      12343338919.74
+    ],
+    [
+      "UHS",
+      "Universal Health Services",
+      10569362715.17
+    ],
+    [
+      "IVZ",
+      "Invesco",
+      12456250169.99
+    ],
+    [
+      "GL",
+      "Globe Life",
+      11692405097.04
+    ],
+    [
+      "TTD",
+      "The Trade Desk, Inc.",
+      6648802807.03
+    ],
+    [
+      "AIZ",
+      "Assurant",
+      15654778212.59
+    ],
+    [
+      "WYNN",
+      "Wynn Resorts",
+      142345614608.96
+    ],
+    [
+      "DVA",
+      "DaVita",
+      10048903654.48
+    ],
+    [
+      "SJM",
+      "J.M. Smucker Company (The)",
+      14183982108.34
+    ],
+    [
+      "ZBRA",
+      "Zebra Technologies",
+      15078344577.36
+    ],
+    [
+      "CPT",
+      "Camden Property Trust",
+      9591678771.16
+    ],
+    [
+      "PSKY",
+      "Paramount Skydance Corp",
+      10992190791.8
+    ],
+    [
+      "AES",
+      "AES Corporation",
+      10724876619.2
+    ],
+    [
+      "RVTY",
+      "Revvity",
+      16889826797.0
+    ],
+    [
+      "MGM",
+      "MGM Resorts",
+      142345614608.96
+    ],
+    [
+      "NWSA",
+      "News Corp (Class A)",
+      13663628368.93
+    ],
+    [
+      "BLDR",
+      "Builders FirstSource",
+      6124951480.45
+    ],
+    [
+      "FRT",
+      "Federal Realty Investment Trust",
+      9508823210.62
+    ],
+    [
+      "AOS",
+      "A. O. Smith",
+      8731382140.0
+    ],
+    [
+      "BAX",
+      "Baxter International",
+      142345614608.96
+    ],
+    [
+      "NCLH",
+      "Norwegian Cruise Line Holdings",
+      7803089705.43
+    ],
+    [
+      "CRL",
+      "Charles River Laboratories",
+      142345614608.96
+    ],
+    [
+      "HSIC",
+      "Henry Schein",
+      142345614608.96
+    ],
+    [
+      "BXP",
+      "BXP, Inc.",
+      142345614608.96
+    ],
+    [
+      "TECH",
+      "Bio-Techne",
+      11436205405.0
+    ],
+    [
+      "TAP",
+      "Molson Coors Beverage Company",
+      142345614608.96
+    ],
+    [
+      "FDS",
+      "FactSet",
+      11017040849.11
+    ],
+    [
+      "SWKS",
+      "Skyworks Solutions",
+      142345614608.96
+    ],
+    [
+      "ARE",
+      "Alexandria Real Estate Equities",
+      7250307837.37
+    ],
+    [
+      "MOS",
+      "Mosaic Company (The)",
+      6386684477.46
+    ],
+    [
+      "POOL",
+      "Pool Corporation",
+      142345614608.96
+    ],
+    [
+      "CAG",
+      "Conagra Brands",
+      142345614608.96
+    ],
+    [
+      "EPAM",
+      "EPAM Systems",
+      8047400458.48
+    ],
+    [
+      "CPB",
+      "Campbell Soup Company",
+      142345614608.96
+    ],
+    [
+      "NWS",
+      "News Corp (Class B)",
+      15176445602.17
+    ]
+  ],
+  "^NDX": [
+    [
+      "NVDA",
+      "Nvidia",
+      3985462423690.8
+    ],
+    [
+      "AAPL",
+      "Apple Inc.",
+      5072893897425.72
+    ],
+    [
+      "MSFT",
+      "Microsoft",
+      3657400816860.0
+    ],
+    [
+      "AMZN",
+      "Amazon",
+      391889338515.21
+    ],
+    [
+      "GOOGL",
+      "Alphabet Inc. (Class A)",
+      3468137475036.62
+    ],
+    [
+      "GOOG",
+      "Alphabet Inc. (Class C)",
+      391889338515.21
+    ],
+    [
+      "AVGO",
+      "Broadcom Inc.",
+      1496771585898.9
+    ],
+    [
+      "META",
+      "Meta Platforms",
+      1527609710384.57
+    ],
+    [
+      "TSLA",
+      "Tesla, Inc.",
+      1523630044089.15
+    ],
+    [
+      "WMT",
+      "Walmart",
+      391889338515.21
+    ],
+    [
+      "ASML",
+      "ASML Holding",
+      533333374316.3
+    ],
+    [
+      "COST",
+      "Costco",
+      486516158706.61
+    ],
+    [
+      "NFLX",
+      "Netflix",
+      391889338515.21
+    ],
+    [
+      "MU",
+      "Micron Technology",
+      800708220943.72
+    ],
+    [
+      "PLTR",
+      "Palantir Technologies",
+      383977518927.28
+    ],
+    [
+      "AMD",
+      "Advanced Micro Devices Inc.",
+      391889338515.21
+    ],
+    [
+      "CSCO",
+      "Cisco",
+      381628996242.6
+    ],
+    [
+      "AMAT",
+      "Applied Materials",
+      275275141178.42
+    ],
+    [
+      "LRCX",
+      "Lam Research",
+      391889338515.21
+    ],
+    [
+      "TMUS",
+      "T-Mobile US",
+      391889338515.21
+    ],
+    [
+      "LIN",
+      "Linde plc",
+      391889338515.21
+    ],
+    [
+      "INTC",
+      "Intel",
+      391889338515.21
+    ],
+    [
+      "PEP",
+      "PepsiCo",
+      191069937658.58
+    ],
+    [
+      "KLAC",
+      "KLA Corporation",
+      391889338515.21
+    ],
+    [
+      "AMGN",
+      "Amgen",
+      391889338515.21
+    ],
+    [
+      "TXN",
+      "Texas Instruments",
+      266080780546.92
+    ],
+    [
+      "GILD",
+      "Gilead Sciences",
+      211589359620.0
+    ],
+    [
+      "ISRG",
+      "Intuitive Surgical",
+      391889338515.21
+    ],
+    [
+      "ARM",
+      "Arm Holdings",
+      391889338515.21
+    ],
+    [
+      "SHOP",
+      "Shopify",
+      391889338515.21
+    ],
+    [
+      "ADI",
+      "Analog Devices",
+      183529169868.75
+    ],
+    [
+      "PDD",
+      "PDD Holdings",
+      124034766829.91
+    ],
+    [
+      "HON",
+      "Honeywell",
+      70444070627.86
+    ],
+    [
+      "QCOM",
+      "Qualcomm",
+      391889338515.21
+    ],
+    [
+      "APP",
+      "Applovin Corp",
+      123887926688.9
+    ],
+    [
+      "BKNG",
+      "Booking Holdings",
+      391889338515.21
+    ],
+    [
+      "PANW",
+      "Palo Alto Networks",
+      290166023986.82
+    ],
+    [
+      "INTU",
+      "Intuit",
+      73612826276.49
+    ],
+    [
+      "VRTX",
+      "Vertex Pharmaceuticals",
+      136540173385.06
+    ],
+    [
+      "SBUX",
+      "Starbucks",
+      391889338515.21
+    ],
+    [
+      "CMCSA",
+      "Comcast",
+      391889338515.21
+    ],
+    [
+      "CEG",
+      "Constellation Energy",
+      391889338515.21
+    ],
+    [
+      "CRWD",
+      "CrowdStrike",
+      213971665182.66
+    ],
+    [
+      "ADBE",
+      "Adobe Inc.",
+      391889338515.21
+    ],
+    [
+      "WDC",
+      "Western Digital",
+      111267591710.25
+    ],
+    [
+      "STX",
+      "Seagate Technology Holdings",
+      391889338515.21
+    ],
+    [
+      "MRVL",
+      "Marvell Technology",
+      130232118703.24
+    ],
+    [
+      "MELI",
+      "MercadoLibre",
+      72246996366.27
+    ],
+    [
+      "MAR",
+      "Marriott International",
+      107026553782.46
+    ],
+    [
+      "ADP",
+      "ADP",
+      119260766218.91
+    ],
+    [
+      "REGN",
+      "Regeneron Pharmaceuticals",
+      97472709653.93
+    ],
+    [
+      "CDNS",
+      "Cadence Design Systems",
+      83446886609.74
+    ],
+    [
+      "SNPS",
+      "Synopsys",
+      81826929604.09
+    ],
+    [
+      "CSX",
+      "CSX Corporation",
+      391889338515.21
+    ],
+    [
+      "ORLY",
+      "O'Reilly Automotive",
+      75087804586.35
+    ],
+    [
+      "ABNB",
+      "Airbnb",
+      102208844534.8
+    ],
+    [
+      "MDLZ",
+      "Mondelez International",
+      83861792608.75
+    ],
+    [
+      "MNST",
+      "Monster Beverage",
+      391889338515.21
+    ],
+    [
+      "AEP",
+      "American Electric Power",
+      391889338515.21
+    ],
+    [
+      "ROST",
+      "Ross Stores",
+      69334100849.63
+    ],
+    [
+      "WBD",
+      "Warner Bros. Discovery",
+      77595882839.69
+    ],
+    [
+      "CTAS",
+      "Cintas",
+      88817753893.98
+    ],
+    [
+      "DASH",
+      "DoorDash",
+      70344783667.84
+    ],
+    [
+      "PCAR",
+      "Paccar",
+      391889338515.21
+    ],
+    [
+      "FTNT",
+      "Fortinet",
+      96320451529.41
+    ],
+    [
+      "BKR",
+      "Baker Hughes",
+      45721333806.11
+    ],
+    [
+      "MPWR",
+      "Monolithic Power Systems",
+      391889338515.21
+    ],
+    [
+      "FANG",
+      "Diamondback Energy",
+      48351869209.25
+    ],
+    [
+      "FAST",
+      "Fastenal",
+      59728517040.86
+    ],
+    [
+      "EA",
+      "Electronic Arts",
+      52925639106.77
+    ],
+    [
+      "ADSK",
+      "Autodesk",
+      53363970382.69
+    ],
+    [
+      "EXC",
+      "Exelon",
+      47656991600.74
+    ],
+    [
+      "NXPI",
+      "NXP Semiconductors",
+      64533126209.96
+    ],
+    [
+      "XEL",
+      "Xcel Energy",
+      391889338515.21
+    ],
+    [
+      "FER",
+      "Ferrovial SE",
+      391889338515.21
+    ],
+    [
+      "IDXX",
+      "Idexx Laboratories",
+      54127741319.09
+    ],
+    [
+      "ALNY",
+      "Alnylam Pharmaceuticals",
+      20891582532.24
+    ],
+    [
+      "MSTR",
+      "MicroStrategy Inc.",
+      35724971315.08
+    ],
+    [
+      "DDOG",
+      "Datadog",
+      61023412498.44
+    ],
+    [
+      "PYPL",
+      "PayPal",
+      45885565775.75
+    ],
+    [
+      "ODFL",
+      "Old Dominion Freight Line",
+      391889338515.21
+    ],
+    [
+      "CCEP",
+      "Coca-Cola Europacific Partners",
+      50683342601.02
+    ],
+    [
+      "TRI",
+      "Thomson Reuters Corporation",
+      44412194911.06
+    ],
+    [
+      "TTWO",
+      "Take-Two Interactive",
+      39195015961.95
+    ],
+    [
+      "ROP",
+      "Roper Technologies",
+      45371559701.35
+    ],
+    [
+      "KDP",
+      "Keurig Dr Pepper",
+      50580400487.98
+    ],
+    [
+      "INSM",
+      "Insmed Incorporated",
+      32707409465.42
+    ],
+    [
+      "MCHP",
+      "Microchip Technology",
+      33317371109.28
+    ],
+    [
+      "AXON",
+      "Axon Enterprise Inc.",
+      25048702708.23
+    ],
+    [
+      "WDAY",
+      "Workday, Inc.",
+      42435280441.28
+    ],
+    [
+      "PAYX",
+      "Paychex",
+      40062042757.33
+    ],
+    [
+      "GEHC",
+      "GE HealthCare",
+      36763325934.76
+    ],
+    [
+      "CPRT",
+      "Copart",
+      29292073643.37
+    ],
+    [
+      "CTSH",
+      "Cognizant",
+      26182571855.83
+    ],
+    [
+      "CHTR",
+      "Charter Communications",
+      14640983740.75
+    ],
+    [
+      "KHC",
+      "Kraft Heinz",
+      29714106996.19
+    ],
+    [
+      "VRSK",
+      "Verisk",
+      25645738092.27
+    ],
+    [
+      "DXCM",
+      "DexCom",
+      30738614308.35
+    ],
+    [
+      "ZS",
+      "Zscaler",
+      37378659865.21
+    ],
+    [
+      "TEAM",
+      "Atlassian",
+      35153638572.08
+    ],
+    [
+      "CSGP",
+      "CoStar Group",
+      12150587612.56
+    ]
+  ],
+  "^DJI": [
+    [
+      "GS",
+      "The Goldman Sachs Group, Inc.",
+      237560489842.09
+    ],
+    [
+      "CAT",
+      "Caterpillar Inc.",
+      250322306890.4
+    ],
+    [
+      "MSFT",
+      "Microsoft Corporation",
+      3657400816860.0
+    ],
+    [
+      "AMGN",
+      "Amgen Inc.",
+      762646248478.32
+    ],
+    [
+      "HD",
+      "The Home Depot, Inc.",
+      762646248478.32
+    ],
+    [
+      "SHW",
+      "Sherwin-Williams",
+      84427783816.75
+    ],
+    [
+      "MCD",
+      "McDonald's Corporation",
+      195064790992.93
+    ],
+    [
+      "AXP",
+      "American Express Company",
+      205792410231.48
+    ],
+    [
+      "V",
+      "Visa Inc.",
+      763858529900.86
+    ],
+    [
+      "JPM",
+      "JPMorgan Chase & Co.",
+      762646248478.32
+    ],
+    [
+      "TRV",
+      "The Travelers Companies, Inc.",
+      80894370873.12
+    ],
+    [
+      "UNH",
+      "UnitedHealth Group Incorporated",
+      301135267073.33
+    ],
+    [
+      "AAPL",
+      "Apple Inc.",
+      5072893897425.72
+    ],
+    [
+      "JNJ",
+      "Johnson & Johnson",
+      650094107947.19
+    ],
+    [
+      "IBM",
+      "International Business Machines Corporation",
+      762646248478.32
+    ],
+    [
+      "HON",
+      "Honeywell International Inc.",
+      70444070627.86
+    ],
+    [
+      "AMZN",
+      "Amazon.com, Inc.amazon.com",
+      762646248478.32
+    ],
+    [
+      "CVX",
+      "Chevron Corporation",
+      402289968869.77
+    ],
+    [
+      "BA",
+      "The Boeing Company",
+      128685945272.93
+    ],
+    [
+      "CRM",
+      "Salesforce, Inc.",
+      152633585525.51
+    ],
+    [
+      "NVDA",
+      "Nvidia",
+      3985462423690.8
+    ],
+    [
+      "MMM",
+      "3M Company",
+      95305603890.11
+    ],
+    [
+      "PG",
+      "The Procter & Gamble Company",
+      393096035199.43
+    ],
+    [
+      "WMT",
+      "Walmart Inc.",
+      762646248478.32
+    ],
+    [
+      "MRK",
+      "Merck & Co., Inc.",
+      333966836362.69
+    ],
+    [
+      "DIS",
+      "The Walt Disney Company",
+      205424722436.62
+    ],
+    [
+      "CSCO",
+      "Cisco Systems, Inc.",
+      381628996242.6
+    ],
+    [
+      "KO",
+      "The Coca-Cola Company",
+      412466384064.27
+    ],
+    [
+      "VZ",
+      "Verizon Communications Inc.",
+      192516595869.28
+    ],
+    [
+      "NKE",
+      "Nike, Inc.",
+      50144023574.0
+    ]
+  ],
+  "^GDAXI": [
+    [
+      "ADS.DE",
+      "adidas AG",
+      28047530594.22
+    ],
+    [
+      "AIR.DE",
+      "Airbus SE",
+      50500114809.12
+    ],
+    [
+      "ALV.DE",
+      "Allianz SE",
+      171214557133.24
+    ],
+    [
+      "BAS.DE",
+      "BASF SE",
+      43216972410.23
+    ],
+    [
+      "BAYN.DE",
+      "Bayer AG",
+      50500114809.12
+    ],
+    [
+      "BEI.DE",
+      "Beiersdorf AG",
+      17272118111.42
+    ],
+    [
+      "BMW.DE",
+      "Bayerische Motoren Werke AG",
+      31330086683.0
+    ],
+    [
+      "BNR.DE",
+      "Brenntag SE",
+      8004724825.4
+    ],
+    [
+      "CBK.DE",
+      "Commerzbank AG",
+      39148283100.29
+    ],
+    [
+      "CON.DE",
+      "Continental AG",
+      14260427198.27
+    ],
+    [
+      "DB1.DE",
+      "Deutsche Boerse AG",
+      50500114809.12
+    ],
+    [
+      "DBK.DE",
+      "Deutsche Bank AG",
+      50500114809.12
+    ],
+    [
+      "DHL.DE",
+      "Deutsche Post AG",
+      64446027751.02
+    ],
+    [
+      "DTE.DE",
+      "Deutsche Telekom AG",
+      50500114809.12
+    ],
+    [
+      "DTG.DE",
+      "Daimler Truck Holding AG",
+      31050708432.0
+    ],
+    [
+      "ENR.DE",
+      "Siemens Energy AG",
+      106509223876.72
+    ],
+    [
+      "EOAN.DE",
+      "E.ON SE",
+      48808690806.27
+    ],
+    [
+      "FME.DE",
+      "Fresenius Medical Care AG",
+      9975539634.22
+    ],
+    [
+      "FRE.DE",
+      "Fresenius SE & Co KGaA",
+      29479839164.12
+    ],
+    [
+      "G1A.DE",
+      "GEA Group AG",
+      11398029544.71
+    ],
+    [
+      "G24.DE",
+      "Scout24 SE",
+      5731391059.23
+    ],
+    [
+      "HEI.DE",
+      "Heidelberg Materials AG",
+      50500114809.12
+    ],
+    [
+      "HEN3.DE",
+      "Henkel AG & Co KGaA",
+      50500114809.12
+    ],
+    [
+      "HNR1.DE",
+      "Hannover Rueck SE",
+      35817348798.0
+    ],
+    [
+      "IFX.DE",
+      "Infineon Technologies AG",
+      61982731165.7
+    ],
+    [
+      "MBG.DE",
+      "Mercedes-Benz Group AG",
+      50500114809.12
+    ],
+    [
+      "MRK.DE",
+      "Merck KGaA",
+      64999292761.0
+    ],
+    [
+      "MTX.DE",
+      "MTU Aero Engines AG",
+      18779296369.2
+    ],
+    [
+      "MUV2.DE",
+      "Muenchener Rueckversicherungs-Gesellschaft AG in Muenchen",
+      50500114809.12
+    ],
+    [
+      "PAH3.DE",
+      "Porsche Automobil Holding SE",
+      50500114809.12
+    ],
+    [
+      "QIA.DE",
+      "QIAGEN NV",
+      9331577500.41
+    ],
+    [
+      "RHM.DE",
+      "Rheinmetall AG",
+      34469030192.44
+    ],
+    [
+      "RWE.DE",
+      "RWE AG",
+      44958344665.09
+    ],
+    [
+      "SAP.DE",
+      "SAP SE",
+      212789092915.99
+    ],
+    [
+      "SHL.DE",
+      "Siemens Healthineers AG",
+      48438930315.07
+    ],
+    [
+      "SIE.DE",
+      "Siemens AG",
+      200912068621.7
+    ],
+    [
+      "SY1.DE",
+      "Symrise AG",
+      50500114809.12
+    ],
+    [
+      "VNA.DE",
+      "Vonovia SE",
+      14517131920.44
+    ],
+    [
+      "VOW3.DE",
+      "Volkswagen AG",
+      50500114809.12
+    ],
+    [
+      "ZAL.DE",
+      "Zalando SE",
+      7114219105.86
+    ]
+  ],
+  "^FTSE": [
+    [
+      "AAF.L",
+      "Airtel Africa PLC",
+      986314777595.39
+    ],
+    [
+      "AAL.L",
+      "Anglo American PLC",
+      2320112663332.52
+    ],
+    [
+      "ABF.L",
+      "Associated British Foods PLC",
+      1408208788536.0
+    ],
+    [
+      "ADM.L",
+      "Admiral Group PLC",
+      2320112663332.52
+    ],
+    [
+      "AHT.L",
+      "Ashtead Group PLC",
+      2320112663332.52
+    ],
+    [
+      "ALW.L",
+      "Alliance Witan PLC",
+      479018684955.42
+    ],
+    [
+      "ANTO.L",
+      "Antofagasta PLC",
+      2320112663332.52
+    ],
+    [
+      "AUTO.L",
+      "Auto Trader Group PLC",
+      2320112663332.52
+    ],
+    [
+      "AV/.L",
+      "Aviva PLC",
+      2320112663332.52
+    ],
+    [
+      "AZN.L",
+      "AstraZeneca PLC",
+      21145211785460.0
+    ],
+    [
+      "BA/.L",
+      "BAE Systems PLC",
+      2320112663332.52
+    ],
+    [
+      "BAB.L",
+      "Babcock International Group PLC",
+      515599879704.0
+    ],
+    [
+      "BARC.L",
+      "Barclays PLC",
+      5449160676424.26
+    ],
+    [
+      "BATS.L",
+      "British American Tobacco PLC",
+      9459383919460.0
+    ],
+    [
+      "BEZ.L",
+      "Beazley PLC",
+      780847675955.0
+    ],
+    [
+      "BKG.L",
+      "Berkeley Group Holdings PLC",
+      313506954925.92
+    ],
+    [
+      "BNZL.L",
+      "Bunzl PLC",
+      901673277936.0
+    ],
+    [
+      "BP/.L",
+      "BP PLC",
+      2320112663332.52
+    ],
+    [
+      "BRBY.L",
+      "Burberry Group PLC",
+      2320112663332.52
+    ],
+    [
+      "BT/A.L",
+      "BT Group PLC",
+      2320112663332.52
+    ],
+    [
+      "BTRW.L",
+      "Barratt Redrow PLC",
+      412464209155.26
+    ],
+    [
+      "CCEP.L",
+      "Coca-Cola Europacific Partners PLC",
+      3915583214520.0
+    ],
+    [
+      "CCH.L",
+      "Coca-Cola HBC AG",
+      1578131501500.0
+    ],
+    [
+      "CNA.L",
+      "Centrica PLC",
+      2320112663332.52
+    ],
+    [
+      "CPG.L",
+      "Compass Group PLC",
+      59392201347.35
+    ],
+    [
+      "CRDA.L",
+      "Croda International PLC",
+      2320112663332.52
+    ],
+    [
+      "CTEC.L",
+      "Convatec Group PLC",
+      516918315815.33
+    ],
+    [
+      "DCC.L",
+      "DCC PLC",
+      2320112663332.52
+    ],
+    [
+      "DGE.L",
+      "Diageo PLC",
+      4209034581393.0
+    ],
+    [
+      "DPLM.L",
+      "Diploma PLC",
+      910503956810.0
+    ],
+    [
+      "EDV.L",
+      "Endeavour Mining PLC",
+      2320112663332.52
+    ],
+    [
+      "ENT.L",
+      "Entain PLC",
+      290770781517.82
+    ],
+    [
+      "EXPN.L",
+      "Experian PLC",
+      2320112663332.52
+    ],
+    [
+      "EZJ.L",
+      "easyJet PLC",
+      515344568120.95
+    ],
+    [
+      "FCIT.L",
+      "F&C Investment Trust PLC",
+      604596848037.0
+    ],
+    [
+      "FRES.L",
+      "Fresnillo PLC",
+      2320112663332.52
+    ],
+    [
+      "GAW.L",
+      "Games Workshop Group PLC",
+      2320112663332.52
+    ],
+    [
+      "GLEN.L",
+      "Glencore PLC",
+      5264153205861.87
+    ],
+    [
+      "GSK.L",
+      "GSK PLC",
+      7467012830211.84
+    ],
+    [
+      "HIK.L",
+      "Hikma Pharmaceuticals PLC",
+      344808841272.0
+    ],
+    [
+      "HLMA.L",
+      "Halma PLC",
+      2320112663332.52
+    ],
+    [
+      "HLN.L",
+      "Haleon PLC",
+      3023817034065.48
+    ],
+    [
+      "HSBA.L",
+      "HSBC Holdings PLC",
+      2320112663332.52
+    ],
+    [
+      "HSX.L",
+      "Hiscox Ltd",
+      2320112663332.52
+    ],
+    [
+      "HWDN.L",
+      "Howden Joinery Group PLC",
+      440873356773.5
+    ],
+    [
+      "IAG.L",
+      "International Consolidated Airlines Group SA",
+      2320112663332.52
+    ],
+    [
+      "ICG.L",
+      "ICG PLC",
+      2320112663332.52
+    ],
+    [
+      "IHG.L",
+      "InterContinental Hotels Group PLC",
+      25411830338.19
+    ],
+    [
+      "III.L",
+      "3i Group PLC",
+      2642652355168.0
+    ],
+    [
+      "IMB.L",
+      "Imperial Brands PLC",
+      2094079336958.0
+    ],
+    [
+      "IMI.L",
+      "IMI PLC",
+      662803758760.0
+    ],
+    [
+      "INF.L",
+      "Informa PLC",
+      2320112663332.52
+    ],
+    [
+      "ITRK.L",
+      "Intertek Group PLC",
+      912534926835.0
+    ],
+    [
+      "JD/.L",
+      "JD Sports Fashion PLC",
+      2320112663332.52
+    ],
+    [
+      "KGF.L",
+      "Kingfisher PLC",
+      2320112663332.52
+    ],
+    [
+      "LAND.L",
+      "Land Securities Group PLC",
+      574151040540.0
+    ],
+    [
+      "LGEN.L",
+      "Legal & General Group PLC",
+      1569906165967.97
+    ],
+    [
+      "LLOY.L",
+      "Lloyds Banking Group PLC",
+      2320112663332.52
+    ],
+    [
+      "LMP.L",
+      "LondonMetric Property PLC",
+      443901981614.0
+    ],
+    [
+      "LSEG.L",
+      "London Stock Exchange Group PLC",
+      4692062206440.0
+    ],
+    [
+      "MKS.L",
+      "Marks & Spencer Group PLC",
+      939142866284.71
+    ],
+    [
+      "MNDI.L",
+      "Mondi PLC",
+      2320112663332.52
+    ],
+    [
+      "MNG.L",
+      "M&G PLC",
+      2320112663332.52
+    ],
+    [
+      "MRO.L",
+      "Melrose Industries PLC",
+      601615869376.05
+    ],
+    [
+      "MTLN.L",
+      "Metlen Energy & Metals PLC",
+      5979811061.8
+    ],
+    [
+      "NG/.L",
+      "National Grid PLC",
+      2320112663332.52
+    ],
+    [
+      "NWG.L",
+      "NatWest Group PLC",
+      2320112663332.52
+    ],
+    [
+      "NXT.L",
+      "Next PLC",
+      1798465563505.0
+    ],
+    [
+      "PCT.L",
+      "Polar Capital Technology Trust PLC",
+      608904291880.0
+    ],
+    [
+      "PHNX.L",
+      "Phoenix Group Holdings PLC",
+      2320112663332.52
+    ],
+    [
+      "PRU.L",
+      "Prudential PLC",
+      2326632485837.71
+    ],
+    [
+      "PSH.L",
+      "Pershing Square Holdings Ltd/Fund",
+      663926311352.78
+    ],
+    [
+      "PSN.L",
+      "Persimmon PLC",
+      395527179984.0
+    ],
+    [
+      "PSON.L",
+      "Pearson PLC",
+      776608814888.0
+    ],
+    [
+      "REL.L",
+      "RELX PLC",
+      5144833002086.0
+    ],
+    [
+      "RIO.L",
+      "Rio Tinto PLC",
+      9168986363291.93
+    ],
+    [
+      "RKT.L",
+      "Reckitt Benckiser Group PLC",
+      3580182192440.0
+    ],
+    [
+      "RMV.L",
+      "Rightmove PLC",
+      386151000410.18
+    ],
+    [
+      "RR/.L",
+      "Rolls-Royce Holdings PLC",
+      2320112663332.52
+    ],
+    [
+      "RTO.L",
+      "Rentokil Initial PLC",
+      936907207754.53
+    ],
+    [
+      "SBRY.L",
+      "J Sainsbury PLC",
+      743253382884.49
+    ],
+    [
+      "SDR.L",
+      "Schroders PLC",
+      918440049563.0
+    ],
+    [
+      "SGE.L",
+      "Sage Group PLC/The",
+      2320112663332.52
+    ],
+    [
+      "SGRO.L",
+      "Segro PLC",
+      1232322425964.55
+    ],
+    [
+      "SHEL.L",
+      "Shell PLC",
+      2320112663332.52
+    ],
+    [
+      "SMIN.L",
+      "Smiths Group PLC",
+      697347743033.0
+    ],
+    [
+      "SMT.L",
+      "Scottish Mortgage Investment Trust PLC",
+      1487183841128.07
+    ],
+    [
+      "SN/.L",
+      "Smith & Nephew PLC",
+      2320112663332.52
+    ],
+    [
+      "SPX.L",
+      "Spirax Group PLC",
+      559372777980.0
+    ],
+    [
+      "SSE.L",
+      "SSE PLC",
+      2320112663332.52
+    ],
+    [
+      "STAN.L",
+      "Standard Chartered PLC",
+      4309679491572.0
+    ],
+    [
+      "STJ.L",
+      "St James's Place PLC",
+      2320112663332.52
+    ],
+    [
+      "SVT.L",
+      "Severn Trent PLC",
+      2320112663332.52
+    ],
+    [
+      "TSCO.L",
+      "Tesco PLC",
+      3415392524730.25
+    ],
+    [
+      "ULVR.L",
+      "Unilever PLC",
+      10535347846907.5
+    ],
+    [
+      "UU/.L",
+      "United Utilities Group PLC",
+      2320112663332.52
+    ],
+    [
+      "VOD.L",
+      "Vodafone Group PLC",
+      2373835665902.44
+    ],
+    [
+      "WEIR.L",
+      "Weir Group PLC/The",
+      563358155010.0
+    ],
+    [
+      "WPP.L",
+      "WPP PLC",
+      427527465148.4
+    ],
+    [
+      "WTB.L",
+      "Whitbread PLC",
+      2320112663332.52
+    ]
+  ],
+  "FTSEMIB.MI": [
+    [
+      "A2A.MI",
+      "A2A",
+      6925735649.91
+    ],
+    [
+      "AMP.MI",
+      "Amplifon",
+      2951136515.55
+    ],
+    [
+      "AVIO.MI",
+      "Avio",
+      1915892785.77
+    ],
+    [
+      "AZM.MI",
+      "Azimut",
+      4956507590.2
+    ],
+    [
+      "BMED.MI",
+      "Banca Mediolanum",
+      26354393923.22
+    ],
+    [
+      "BMPS.MI",
+      "Banca Monte dei Paschi di Siena",
+      33313216193.43
+    ],
+    [
+      "BAMI.MI",
+      "Banco BPM",
+      26354393923.22
+    ],
+    [
+      "BPE.MI",
+      "BPER Banca",
+      26354393923.22
+    ],
+    [
+      "BC.MI",
+      "Brunello Cucinelli",
+      6066960083.01
+    ],
+    [
+      "BZU.MI",
+      "Buzzi",
+      7518581267.78
+    ],
+    [
+      "CPR.MI",
+      "Campari",
+      26354393923.22
+    ],
+    [
+      "DIA.MI",
+      "Diasorin",
+      26354393923.22
+    ],
+    [
+      "ENEL.MI",
+      "Enel",
+      93789958877.61
+    ],
+    [
+      "ENI.MI",
+      "Eni",
+      67336936206.65
+    ],
+    [
+      "RACE.MI",
+      "Ferrari",
+      63995745764.59
+    ],
+    [
+      "FCT.MI",
+      "Fincantieri",
+      26354393923.22
+    ],
+    [
+      "FBK.MI",
+      "FinecoBank",
+      13472259526.49
+    ],
+    [
+      "G.MI",
+      "Generali",
+      65445167994.0
+    ],
+    [
+      "HER.MI",
+      "Hera",
+      5186591542.13
+    ],
+    [
+      "ISP.MI",
+      "Intesa Sanpaolo",
+      100260268767.33
+    ],
+    [
+      "INW.MI",
+      "INWIT",
+      6574644961.47
+    ],
+    [
+      "IG.MI",
+      "Italgas",
+      9161497460.78
+    ],
+    [
+      "IVG.MI",
+      "Iveco",
+      3824739999.64
+    ],
+    [
+      "LDO.MI",
+      "Leonardo",
+      28839867600.0
+    ],
+    [
+      "LTMC.MI",
+      "Lottomatica Group",
+      5997386332.38
+    ],
+    [
+      "MB.MI",
+      "Mediobanca",
+      26354393923.22
+    ],
+    [
+      "MONC.MI",
+      "Moncler",
+      26354393923.22
+    ],
+    [
+      "NEXI.MI",
+      "Nexi",
+      26354393923.22
+    ],
+    [
+      "PST.MI",
+      "Poste italiane",
+      37424081185.56
+    ],
+    [
+      "PRY.MI",
+      "Prysmian",
+      31723051208.0
+    ],
+    [
+      "REC.MI",
+      "Recordati",
+      26354393923.22
+    ],
+    [
+      "SPM.MI",
+      "Saipem",
+      8413065716.25
+    ],
+    [
+      "SRG.MI",
+      "Snam",
+      26354393923.22
+    ],
+    [
+      "STLAM.MI",
+      "Stellantis",
+      9275828872.18
+    ],
+    [
+      "STMMI.MI",
+      "STMicroelectronics",
+      34948923676.7
+    ],
+    [
+      "TIT.MI",
+      "Telecom Italia",
+      26354393923.22
+    ],
+    [
+      "TEN.MI",
+      "Tenaris",
+      24806848496.8
+    ],
+    [
+      "TRN.MI",
+      "Terna",
+      18908482571.87
+    ],
+    [
+      "UCG.MI",
+      "UniCredit",
+      26354393923.22
+    ],
+    [
+      "UNI.MI",
+      "Unipol",
+      18535259080.74
+    ]
+  ],
+  "^HSI": [
+    [
+      "0101.HK",
+      "Hang Lung Properties Ltd",
+      31712786916.51
+    ],
+    [
+      "1024.HK",
+      "Kuaishou Technology",
+      84843506297.05
+    ],
+    [
+      "1038.HK",
+      "CK Infrastructure Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "1044.HK",
+      "Hengan International Group Co Ltd",
+      420717855758.95
+    ],
+    [
+      "1088.HK",
+      "China Shenhua Energy Co Ltd",
+      874084185903.47
+    ],
+    [
+      "1093.HK",
+      "CSPC Pharmaceutical Group Ltd",
+      420717855758.95
+    ],
+    [
+      "1099.HK",
+      "Sinopharm Group Co Ltd",
+      51584448980.01
+    ],
+    [
+      "1109.HK",
+      "China Resources Land Ltd",
+      420717855758.95
+    ],
+    [
+      "1113.HK",
+      "CK Asset Holdings Ltd",
+      173728994314.02
+    ],
+    [
+      "1177.HK",
+      "Sino Biopharmaceutical Ltd",
+      89634144108.05
+    ],
+    [
+      "0011.HK",
+      "Hang Seng Bank Ltd",
+      420717855758.95
+    ],
+    [
+      "1209.HK",
+      "China Resources Mixc Lifestyle Services Ltd",
+      84954652786.25
+    ],
+    [
+      "1211.HK",
+      "BYD Co Ltd",
+      420717855758.95
+    ],
+    [
+      "1299.HK",
+      "AIA Group Ltd",
+      762432372728.0
+    ],
+    [
+      "0012.HK",
+      "Henderson Land Development Co Ltd",
+      138270010220.1
+    ],
+    [
+      "1378.HK",
+      "China Hongqiao Group Ltd",
+      159170771696.59
+    ],
+    [
+      "1398.HK",
+      "Industrial & Commercial Bank of China Ltd",
+      2738982065335.24
+    ],
+    [
+      "0016.HK",
+      "Sun Hung Kai Properties Ltd",
+      314409159729.0
+    ],
+    [
+      "0175.HK",
+      "Geely Automobile Holdings Ltd",
+      143455691947.39
+    ],
+    [
+      "1810.HK",
+      "Xiaomi Corp",
+      681754681560.5
+    ],
+    [
+      "1876.HK",
+      "Budweiser Brewing Co APAC Ltd",
+      420717855758.95
+    ],
+    [
+      "1928.HK",
+      "Sands China Ltd",
+      82147799507.52
+    ],
+    [
+      "1929.HK",
+      "Chow Tai Fook Jewellery Group Ltd",
+      420717855758.95
+    ],
+    [
+      "1997.HK",
+      "Wharf Real Estate Investment Co Ltd",
+      420717855758.95
+    ],
+    [
+      "0001.HK",
+      "CK Hutchison Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "2015.HK",
+      "Li Auto Inc",
+      80879237473.16
+    ],
+    [
+      "2020.HK",
+      "ANTA Sports Products Ltd",
+      222748171022.25
+    ],
+    [
+      "2057.HK",
+      "ZTO Express Cayman Inc",
+      116848935735.5
+    ],
+    [
+      "2269.HK",
+      "Wuxi Biologics Cayman Inc",
+      420717855758.95
+    ],
+    [
+      "2313.HK",
+      "Shenzhou International Group Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "2318.HK",
+      "Ping An Insurance Group Co of China Ltd",
+      909003641964.03
+    ],
+    [
+      "2319.HK",
+      "China Mengniu Dairy Co Ltd",
+      420717855758.95
+    ],
+    [
+      "2331.HK",
+      "Li Ning Co Ltd",
+      31870647746.25
+    ],
+    [
+      "2359.HK",
+      "WuXi AppTec Co Ltd",
+      420717855758.95
+    ],
+    [
+      "2382.HK",
+      "Sunny Optical Technology Group Co Ltd",
+      420717855758.95
+    ],
+    [
+      "2388.HK",
+      "BOC Hong Kong Holdings Ltd",
+      486982273571.46
+    ],
+    [
+      "0241.HK",
+      "Alibaba Health Information Technology Ltd",
+      41651400756.17
+    ],
+    [
+      "2618.HK",
+      "JD Logistics Inc",
+      52569646920.95
+    ],
+    [
+      "2628.HK",
+      "China Life Insurance Co Ltd",
+      612778813025.7
+    ],
+    [
+      "0267.HK",
+      "CITIC Ltd",
+      347628632879.97
+    ],
+    [
+      "2688.HK",
+      "ENN Energy Holdings Ltd",
+      53658104218.43
+    ],
+    [
+      "0027.HK",
+      "Galaxy Entertainment Group Ltd",
+      141676056151.15
+    ],
+    [
+      "0285.HK",
+      "BYD Electronic International Co Ltd",
+      40340106603.63
+    ],
+    [
+      "0288.HK",
+      "WH Group Ltd",
+      420717855758.95
+    ],
+    [
+      "2899.HK",
+      "Zijin Mining Group Co Ltd",
+      420717855758.95
+    ],
+    [
+      "0291.HK",
+      "China Resources Beer Holdings Co Ltd",
+      420717855758.95
+    ],
+    [
+      "0002.HK",
+      "CLP Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "0300.HK",
+      "Midea Group Co Ltd",
+      779818934578.9
+    ],
+    [
+      "0316.HK",
+      "Orient Overseas International Ltd",
+      99188067194.1
+    ],
+    [
+      "0322.HK",
+      "Tingyi Cayman Islands Holding Corp",
+      75710100535.19
+    ],
+    [
+      "3690.HK",
+      "Meituan",
+      396232183765.44
+    ],
+    [
+      "3692.HK",
+      "Hansoh Pharmaceutical Group Co Ltd",
+      189520912115.85
+    ],
+    [
+      "0386.HK",
+      "China Petroleum & Chemical Corp",
+      541862876040.33
+    ],
+    [
+      "0388.HK",
+      "Hong Kong Exchanges & Clearing Ltd",
+      445686018091.84
+    ],
+    [
+      "3968.HK",
+      "China Merchants Bank Co Ltd",
+      1342956778253.25
+    ],
+    [
+      "3988.HK",
+      "Bank of China Ltd",
+      420717855758.95
+    ],
+    [
+      "0003.HK",
+      "Hong Kong & China Gas Co Ltd",
+      135563953770.61
+    ],
+    [
+      "0005.HK",
+      "HSBC Holdings PLC",
+      420717855758.95
+    ],
+    [
+      "6618.HK",
+      "JD Health International Inc",
+      105318315443.27
+    ],
+    [
+      "6690.HK",
+      "Haier Smart Home Co Ltd",
+      203452007224.68
+    ],
+    [
+      "0669.HK",
+      "Techtronic Industries Co Ltd",
+      248259571521.59
+    ],
+    [
+      "0066.HK",
+      "MTR Corp Ltd",
+      197962540620.85
+    ],
+    [
+      "6862.HK",
+      "Haidilao International Holding Ltd",
+      51853204072.58
+    ],
+    [
+      "0688.HK",
+      "China Overseas Land & Investment Ltd",
+      115906318305.71
+    ],
+    [
+      "0006.HK",
+      "Power Assets Holdings Ltd",
+      140866047427.59
+    ],
+    [
+      "0700.HK",
+      "Tencent Holdings Ltd",
+      3075974011461.36
+    ],
+    [
+      "0728.HK",
+      "China Telecom Corp Ltd",
+      420717855758.95
+    ],
+    [
+      "0762.HK",
+      "China Unicom Hong Kong Ltd",
+      159721553580.28
+    ],
+    [
+      "0823.HK",
+      "Link REIT",
+      101333384288.64
+    ],
+    [
+      "0836.HK",
+      "China Resources Power Holdings Co Ltd",
+      99968982194.55
+    ],
+    [
+      "0857.HK",
+      "PetroChina Co Ltd",
+      1751510701864.69
+    ],
+    [
+      "0868.HK",
+      "Xinyi Glass Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "0881.HK",
+      "Zhongsheng Group Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "0883.HK",
+      "CNOOC Ltd",
+      991474869116.22
+    ],
+    [
+      "0939.HK",
+      "China Construction Bank Corp",
+      420717855758.95
+    ],
+    [
+      "0941.HK",
+      "China Mobile Ltd",
+      1707591085436.25
+    ],
+    [
+      "0960.HK",
+      "Longfor Group Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "9618.HK",
+      "JD.com Inc",
+      265105812514.56
+    ],
+    [
+      "9633.HK",
+      "Nongfu Spring Co Ltd",
+      521611123644.52
+    ],
+    [
+      "0968.HK",
+      "Xinyi Solar Holdings Ltd",
+      420717855758.95
+    ],
+    [
+      "0981.HK",
+      "Semiconductor Manufacturing International Corp",
+      419559524230.0
+    ],
+    [
+      "9888.HK",
+      "Baidu Inc",
+      169898446010.56
+    ],
+    [
+      "9901.HK",
+      "New Oriental Education & Technology Group Inc",
+      59500354575.03
+    ],
+    [
+      "0992.HK",
+      "Lenovo Group Ltd",
+      420717855758.95
+    ],
+    [
+      "9961.HK",
+      "Trip.com Group Ltd",
+      197853388439.23
+    ],
+    [
+      "9988.HK",
+      "Alibaba Group Holding Ltd",
+      420717855758.95
+    ],
+    [
+      "9992.HK",
+      "Pop Mart International Group Ltd",
+      181862145266.09
+    ],
+    [
+      "9999.HK",
+      "NetEase Inc",
+      499429338096.0
+    ]
+  ],
+  "000300.SS": [
+    [
+      "000001.SZ",
+      "\u5e73\u5b89\u94f6\u884c",
+      238692797536.79
+    ],
+    [
+      "000002.SZ",
+      "\u4e07\u79d1A",
+      33525292930.83
+    ],
+    [
+      "000063.SZ",
+      "\u4e2d\u5174\u901a\u8baf",
+      127576875801.24
+    ],
+    [
+      "000100.SZ",
+      "TCL\u79d1\u6280",
+      212570980037.54
+    ],
+    [
+      "000157.SZ",
+      "\u4e2d\u8054\u91cd\u79d1",
+      51804724084.15
+    ],
+    [
+      "000166.SZ",
+      "\u7533\u4e07\u5b8f\u6e90",
+      108673363211.19
+    ],
+    [
+      "000301.SZ",
+      "\u4e1c\u65b9\u76db\u8679",
+      61881143177.89
+    ],
+    [
+      "000333.SZ",
+      "\u7f8e\u7684\u96c6\u56e2",
+      719005313281.81
+    ],
+    [
+      "000338.SZ",
+      "\u6f4d\u67f4\u52a8\u529b",
+      162781757818.03
+    ],
+    [
+      "000408.SZ",
+      "\u85cf\u683c\u77ff\u4e1a",
+      95358636832.94
+    ],
+    [
+      "000425.SZ",
+      "\u5f90\u5de5\u673a\u68b0",
+      74951747990.47
+    ],
+    [
+      "000538.SZ",
+      "\u4e91\u5357\u767d\u836f",
+      212570980037.54
+    ],
+    [
+      "000568.SZ",
+      "\u6cf8\u5dde\u8001\u7a96",
+      116118305517.69
+    ],
+    [
+      "000596.SZ",
+      "\u53e4\u4e95\u8d21\u9152",
+      56750496322.63
+    ],
+    [
+      "000617.SZ",
+      "\u4e2d\u6cb9\u8d44\u672c",
+      75473209449.22
+    ],
+    [
+      "000625.SZ",
+      "\u957f\u5b89\u6c7d\u8f66",
+      66119080761.45
+    ],
+    [
+      "000630.SZ",
+      "\u94dc\u9675\u6709\u8272",
+      56990253917.5
+    ],
+    [
+      "000651.SZ",
+      "\u683c\u529b\u7535\u5668",
+      212570980037.54
+    ],
+    [
+      "000661.SZ",
+      "\u957f\u6625\u9ad8\u65b0",
+      212570980037.54
+    ],
+    [
+      "000708.SZ",
+      "\u4e2d\u4fe1\u7279\u94a2",
+      212570980037.54
+    ],
+    [
+      "000725.SZ",
+      "\u4eac\u4e1c\u65b9A",
+      212570980037.54
+    ],
+    [
+      "000768.SZ",
+      "\u4e2d\u822a\u897f\u98de",
+      55862458036.44
+    ],
+    [
+      "000776.SZ",
+      "\u5e7f\u53d1\u8bc1\u5238",
+      144524891215.27
+    ],
+    [
+      "000786.SZ",
+      "\u5317\u65b0\u5efa\u6750",
+      25688076920.92
+    ],
+    [
+      "000792.SZ",
+      "\u76d0\u6e56\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "000807.SZ",
+      "\u4e91\u94dd\u80a1\u4efd",
+      71093126802.5
+    ],
+    [
+      "000858.SZ",
+      "\u4e94 \u7cae \u6db2",
+      276952725233.89
+    ],
+    [
+      "000876.SZ",
+      "\u65b0 \u5e0c \u671b",
+      34437261662.4
+    ],
+    [
+      "000895.SZ",
+      "\u53cc\u6c47\u53d1\u5c55",
+      212570980037.54
+    ],
+    [
+      "000938.SZ",
+      "\u7d2b\u5149\u80a1\u4efd",
+      63836981914.85
+    ],
+    [
+      "000963.SZ",
+      "\u534e\u4e1c\u533b\u836f",
+      42703492917.8
+    ],
+    [
+      "000975.SZ",
+      "\u5c71\u91d1\u56fd\u9645",
+      212570980037.54
+    ],
+    [
+      "000977.SZ",
+      "\u6d6a\u6f6e\u4fe1\u606f",
+      64598290518.24
+    ],
+    [
+      "000983.SZ",
+      "\u5c71\u897f\u7126\u7164",
+      34346462489.77
+    ],
+    [
+      "000999.SZ",
+      "\u534e\u6da6\u4e09\u4e5d",
+      42271132958.35
+    ],
+    [
+      "001391.SZ",
+      "\u56fd\u8d27\u822a",
+      46393748072.84
+    ],
+    [
+      "001965.SZ",
+      "\u62db\u5546\u516c\u8def",
+      212570980037.54
+    ],
+    [
+      "001979.SZ",
+      "\u62db\u5546\u86c7\u53e3",
+      64013827554.26
+    ],
+    [
+      "002001.SZ",
+      "\u65b0\u548c\u6210",
+      76374529920.42
+    ],
+    [
+      "002027.SZ",
+      "\u5206\u4f17\u4f20\u5a92",
+      77554610875.84
+    ],
+    [
+      "002028.SZ",
+      "\u601d\u6e90\u7535\u6c14",
+      212570980037.54
+    ],
+    [
+      "002049.SZ",
+      "\u7d2b\u5149\u56fd\u5fae",
+      40829377986.75
+    ],
+    [
+      "002050.SZ",
+      "\u4e09\u82b1\u667a\u63a7",
+      144587361374.97
+    ],
+    [
+      "002074.SZ",
+      "\u56fd\u8f69\u9ad8\u79d1",
+      212570980037.54
+    ],
+    [
+      "002142.SZ",
+      "\u5b81\u6ce2\u94f6\u884c",
+      232314326077.82
+    ],
+    [
+      "002179.SZ",
+      "\u4e2d\u822a\u5149\u7535",
+      71177345723.44
+    ],
+    [
+      "002230.SZ",
+      "\u79d1\u5927\u8baf\u98de",
+      85177748998.15
+    ],
+    [
+      "002236.SZ",
+      "\u5927\u534e\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "002241.SZ",
+      "\u6b4c\u5c14\u80a1\u4efd",
+      81453388411.97
+    ],
+    [
+      "002252.SZ",
+      "\u4e0a\u6d77\u83b1\u58eb",
+      30326294642.27
+    ],
+    [
+      "002304.SZ",
+      "\u6d0b\u6cb3\u80a1\u4efd",
+      52002484644.08
+    ],
+    [
+      "002311.SZ",
+      "\u6d77\u5927\u96c6\u56e2",
+      212570980037.54
+    ],
+    [
+      "002352.SZ",
+      "\u987a\u4e30\u63a7\u80a1",
+      212570980037.54
+    ],
+    [
+      "002371.SZ",
+      "\u5317\u65b9\u534e\u521b",
+      212570980037.54
+    ],
+    [
+      "002384.SZ",
+      "\u4e1c\u5c71\u7cbe\u5bc6",
+      141429900279.54
+    ],
+    [
+      "002415.SZ",
+      "\u6d77\u5eb7\u5a01\u89c6",
+      319395759533.02
+    ],
+    [
+      "002422.SZ",
+      "\u79d1\u4f26\u836f\u4e1a",
+      212570980037.54
+    ],
+    [
+      "002459.SZ",
+      "\u6676\u6fb3\u79d1\u6280",
+      17971769589.08
+    ],
+    [
+      "002460.SZ",
+      "\u8d63\u950b\u9502\u4e1a",
+      212570980037.54
+    ],
+    [
+      "002463.SZ",
+      "\u6caa\u7535\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "002466.SZ",
+      "\u5929\u9f50\u9502\u4e1a",
+      55161989004.6
+    ],
+    [
+      "002475.SZ",
+      "\u7acb\u8baf\u7cbe\u5bc6",
+      372454526215.5
+    ],
+    [
+      "002493.SZ",
+      "\u8363\u76db\u77f3\u5316",
+      107286607521.56
+    ],
+    [
+      "002594.SZ",
+      "\u6bd4\u4e9a\u8fea",
+      212570980037.54
+    ],
+    [
+      "002600.SZ",
+      "\u9886\u76ca\u667a\u9020",
+      87140018116.21
+    ],
+    [
+      "002601.SZ",
+      "\u9f99\u4f70\u96c6\u56e2",
+      212570980037.54
+    ],
+    [
+      "002625.SZ",
+      "\u5149\u542f\u6280\u672f",
+      212570980037.54
+    ],
+    [
+      "002648.SZ",
+      "\u536b\u661f\u5316\u5b66",
+      212570980037.54
+    ],
+    [
+      "002709.SZ",
+      "\u5929\u8d50\u6750\u6599",
+      48782783156.04
+    ],
+    [
+      "002714.SZ",
+      "\u7267\u539f\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "002736.SZ",
+      "\u56fd\u4fe1\u8bc1\u5238",
+      91151509327.09
+    ],
+    [
+      "002916.SZ",
+      "\u6df1\u5357\u7535\u8def",
+      141335303962.5
+    ],
+    [
+      "002920.SZ",
+      "\u5fb7\u8d5b\u897f\u5a01",
+      212570980037.54
+    ],
+    [
+      "002938.SZ",
+      "\u9e4f\u9f0e\u63a7\u80a1",
+      106606686268.0
+    ],
+    [
+      "003816.SZ",
+      "\u4e2d\u56fd\u5e7f\u6838",
+      212570980037.54
+    ],
+    [
+      "300014.SZ",
+      "\u4ebf\u7eac\u9502\u80fd",
+      98663645516.54
+    ],
+    [
+      "300015.SZ",
+      "\u7231\u5c14\u773c\u79d1",
+      81672803644.61
+    ],
+    [
+      "300033.SZ",
+      "\u540c\u82b1\u987a",
+      212570980037.54
+    ],
+    [
+      "300059.SZ",
+      "\u4e1c\u65b9\u8d22\u5bcc",
+      284957823370.16
+    ],
+    [
+      "300122.SZ",
+      "\u667a\u98de\u751f\u7269",
+      33393366514.07
+    ],
+    [
+      "300124.SZ",
+      "\u6c47\u5ddd\u6280\u672f",
+      145340349146.81
+    ],
+    [
+      "300251.SZ",
+      "\u5149\u7ebf\u4f20\u5a92",
+      32328145863.53
+    ],
+    [
+      "300274.SZ",
+      "\u9633\u5149\u7535\u6e90",
+      212570980037.54
+    ],
+    [
+      "300308.SZ",
+      "\u4e2d\u9645\u65ed\u521b",
+      212570980037.54
+    ],
+    [
+      "300316.SZ",
+      "\u6676\u76db\u673a\u7535",
+      39312205185.4
+    ],
+    [
+      "300347.SZ",
+      "\u6cf0\u683c\u533b\u836f",
+      212570980037.54
+    ],
+    [
+      "300394.SZ",
+      "\u5929\u5b5a\u901a\u4fe1",
+      132611606223.12
+    ],
+    [
+      "300408.SZ",
+      "\u4e09\u73af\u96c6\u56e2",
+      212570980037.54
+    ],
+    [
+      "300413.SZ",
+      "\u8292\u679c\u8d85\u5a92",
+      58572267718.58
+    ],
+    [
+      "300418.SZ",
+      "\u6606\u4ed1\u4e07\u7ef4",
+      43279969593.36
+    ],
+    [
+      "300433.SZ",
+      "\u84dd\u601d\u79d1\u6280",
+      126584203646.18
+    ],
+    [
+      "300442.SZ",
+      "\u6da6\u6cfd\u79d1\u6280",
+      212570980037.54
+    ],
+    [
+      "300476.SZ",
+      "\u80dc\u5b8f\u79d1\u6280",
+      120214238026.24
+    ],
+    [
+      "300498.SZ",
+      "\u6e29\u6c0f\u80a1\u4efd",
+      115911451160.83
+    ],
+    [
+      "300502.SZ",
+      "\u65b0\u6613\u76db",
+      251066649391.24
+    ],
+    [
+      "300628.SZ",
+      "\u4ebf\u8054\u7f51\u7edc",
+      212570980037.54
+    ],
+    [
+      "300661.SZ",
+      "\u5723\u90a6\u80a1\u4efd",
+      52388088951.54
+    ],
+    [
+      "300750.SZ",
+      "\u5b81\u5fb7\u65f6\u4ee3",
+      1052097738511.83
+    ],
+    [
+      "300759.SZ",
+      "\u5eb7\u9f99\u5316\u6210",
+      212570980037.54
+    ],
+    [
+      "300760.SZ",
+      "\u8fc8\u745e\u533b\u7597",
+      218366253768.08
+    ],
+    [
+      "300782.SZ",
+      "\u5353\u80dc\u5fae",
+      212570980037.54
+    ],
+    [
+      "300803.SZ",
+      "\u6307\u5357\u9488",
+      36781277218.09
+    ],
+    [
+      "300832.SZ",
+      "\u65b0\u4ea7\u4e1a",
+      212570980037.54
+    ],
+    [
+      "300866.SZ",
+      "\u5b89\u514b\u521b\u65b0",
+      66941810117.75
+    ],
+    [
+      "300896.SZ",
+      "\u7231\u7f8e\u5ba2",
+      24694538282.9
+    ],
+    [
+      "300979.SZ",
+      "\u534e\u5229\u96c6\u56e2",
+      41801939643.86
+    ],
+    [
+      "300999.SZ",
+      "\u91d1\u9f99\u9c7c",
+      135539788400.0
+    ],
+    [
+      "301236.SZ",
+      "\u8f6f\u901a\u52a8\u529b",
+      32328960740.53
+    ],
+    [
+      "301269.SZ",
+      "\u534e\u5927\u4e5d\u5929",
+      50946862347.13
+    ],
+    [
+      "302132.SZ",
+      "\u4e2d\u822a\u6210\u98de",
+      156718163279.69
+    ],
+    [
+      "600000.SS",
+      "\u6d66\u53d1\u94f6\u884c",
+      356039397451.31
+    ],
+    [
+      "600009.SS",
+      "\u4e0a\u6d77\u673a\u573a",
+      61336915486.78
+    ],
+    [
+      "600010.SS",
+      "\u5305\u94a2\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "600011.SS",
+      "\u534e\u80fd\u56fd\u9645",
+      122412763174.4
+    ],
+    [
+      "600015.SS",
+      "\u534e\u590f\u94f6\u884c",
+      106948315965.88
+    ],
+    [
+      "600016.SS",
+      "\u6c11\u751f\u94f6\u884c",
+      153676288524.48
+    ],
+    [
+      "600018.SS",
+      "\u4e0a\u6e2f\u96c6\u56e2",
+      138515600943.81
+    ],
+    [
+      "600019.SS",
+      "\u5b9d\u94a2\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "600023.SS",
+      "\u6d59\u80fd\u7535\u529b",
+      73479855720.27
+    ],
+    [
+      "600025.SS",
+      "\u534e\u80fd\u6c34\u7535",
+      217052240986.85
+    ],
+    [
+      "600026.SS",
+      "\u4e2d\u8fdc\u6d77\u80fd",
+      212570980037.54
+    ],
+    [
+      "600027.SS",
+      "\u534e\u7535\u56fd\u9645",
+      60729579203.8
+    ],
+    [
+      "600028.SS",
+      "\u4e2d\u56fd\u77f3\u5316",
+      212570980037.54
+    ],
+    [
+      "600029.SS",
+      "\u5357\u65b9\u822a\u7a7a",
+      212570980037.54
+    ],
+    [
+      "600030.SS",
+      "\u4e2d\u4fe1\u8bc1\u5238",
+      392169238481.39
+    ],
+    [
+      "600031.SS",
+      "\u4e09\u4e00\u91cd\u5de5",
+      168084687422.07
+    ],
+    [
+      "600036.SS",
+      "\u62db\u5546\u94f6\u884c",
+      1097567692100.25
+    ],
+    [
+      "600039.SS",
+      "\u56db\u5ddd\u8def\u6865",
+      76521199334.55
+    ],
+    [
+      "600048.SS",
+      "\u4fdd\u5229\u53d1\u5c55",
+      212570980037.54
+    ],
+    [
+      "600050.SS",
+      "\u4e2d\u56fd\u8054\u901a",
+      140064626061.28
+    ],
+    [
+      "600061.SS",
+      "\u56fd\u6295\u8d44\u672c",
+      212570980037.54
+    ],
+    [
+      "600066.SS",
+      "\u5b87\u901a\u5ba2\u8f66",
+      71023174327.68
+    ],
+    [
+      "600085.SS",
+      "\u540c\u4ec1\u5802",
+      32023831140.87
+    ],
+    [
+      "600089.SS",
+      "\u7279\u53d8\u7535\u5de5",
+      92372574790.53
+    ],
+    [
+      "600104.SS",
+      "\u4e0a\u6c7d\u96c6\u56e2",
+      112538766325.65
+    ],
+    [
+      "600111.SS",
+      "\u5317\u65b9\u7a00\u571f",
+      114055324557.02
+    ],
+    [
+      "600115.SS",
+      "\u4e2d\u56fd\u4e1c\u822a",
+      76865324032.89
+    ],
+    [
+      "600150.SS",
+      "\u4e2d\u56fd\u8239\u8236",
+      265955457466.24
+    ],
+    [
+      "600160.SS",
+      "\u5de8\u5316\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "600161.SS",
+      "\u5929\u575b\u751f\u7269",
+      21849954866.5
+    ],
+    [
+      "600176.SS",
+      "\u4e2d\u56fd\u5de8\u77f3",
+      106923778339.9
+    ],
+    [
+      "600183.SS",
+      "\u751f\u76ca\u79d1\u6280",
+      149626622365.63
+    ],
+    [
+      "600188.SS",
+      "\u5156\u77ff\u80fd\u6e90",
+      212570980037.54
+    ],
+    [
+      "600196.SS",
+      "\u590d\u661f\u533b\u836f",
+      54316532877.98
+    ],
+    [
+      "600219.SS",
+      "\u5357\u5c71\u94dd\u4e1a",
+      212570980037.54
+    ],
+    [
+      "600233.SS",
+      "\u5706\u901a\u901f\u9012",
+      62681383172.17
+    ],
+    [
+      "600276.SS",
+      "\u6052\u745e\u533b\u836f",
+      212570980037.54
+    ],
+    [
+      "600309.SS",
+      "\u4e07\u534e\u5316\u5b66",
+      211995542334.1
+    ],
+    [
+      "600346.SS",
+      "\u6052\u529b\u77f3\u5316",
+      110654650515.56
+    ],
+    [
+      "600362.SS",
+      "\u6c5f\u897f\u94dc\u4e1a",
+      98064495692.86
+    ],
+    [
+      "600372.SS",
+      "\u4e2d\u822a\u673a\u8f7d",
+      212570980037.54
+    ],
+    [
+      "600377.SS",
+      "\u5b81\u6caa\u9ad8\u901f",
+      73349605713.92
+    ],
+    [
+      "600406.SS",
+      "\u56fd\u7535\u5357\u745e",
+      212570980037.54
+    ],
+    [
+      "600415.SS",
+      "\u5c0f\u5546\u54c1\u57ce",
+      65199521079.77
+    ],
+    [
+      "600426.SS",
+      "\u534e\u9c81\u6052\u5347",
+      212570980037.54
+    ],
+    [
+      "600436.SS",
+      "\u7247\u4ed4\u7640",
+      212570980037.54
+    ],
+    [
+      "600438.SS",
+      "\u901a\u5a01\u80a1\u4efd",
+      50872499429.89
+    ],
+    [
+      "600460.SS",
+      "\u58eb\u5170\u5fae",
+      36759347309.97
+    ],
+    [
+      "600482.SS",
+      "\u4e2d\u56fd\u52a8\u529b",
+      62104583652.25
+    ],
+    [
+      "600489.SS",
+      "\u4e2d\u91d1\u9ec4\u91d1",
+      81677218552.5
+    ],
+    [
+      "600515.SS",
+      "\u6d77\u5357\u673a\u573a",
+      212570980037.54
+    ],
+    [
+      "600519.SS",
+      "\u8d35\u5dde\u8305\u53f0",
+      212570980037.54
+    ],
+    [
+      "600522.SS",
+      "\u4e2d\u5929\u79d1\u6280",
+      74607081497.68
+    ],
+    [
+      "600547.SS",
+      "\u5c71\u4e1c\u9ec4\u91d1",
+      104875896693.75
+    ],
+    [
+      "600570.SS",
+      "\u6052\u751f\u7535\u5b50",
+      212570980037.54
+    ],
+    [
+      "600584.SS",
+      "\u957f\u7535\u79d1\u6280",
+      91653816459.74
+    ],
+    [
+      "600585.SS",
+      "\u6d77\u87ba\u6c34\u6ce5",
+      212570980037.54
+    ],
+    [
+      "600588.SS",
+      "\u7528\u53cb\u7f51\u7edc",
+      27609338804.02
+    ],
+    [
+      "600600.SS",
+      "\u9752\u5c9b\u5564\u9152",
+      72984438973.5
+    ],
+    [
+      "600660.SS",
+      "\u798f\u8000\u73bb\u7483",
+      147476602612.95
+    ],
+    [
+      "600674.SS",
+      "\u5ddd\u6295\u80fd\u6e90",
+      90813921114.71
+    ],
+    [
+      "600690.SS",
+      "\u6d77\u5c14\u667a\u5bb6",
+      212570980037.54
+    ],
+    [
+      "600741.SS",
+      "\u534e\u57df\u6c7d\u8f66",
+      49087911468.74
+    ],
+    [
+      "600760.SS",
+      "\u4e2d\u822a\u6c88\u98de",
+      212570980037.54
+    ],
+    [
+      "600795.SS",
+      "\u56fd\u7535\u7535\u529b",
+      212570980037.54
+    ],
+    [
+      "600803.SS",
+      "\u65b0\u5965\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "600809.SS",
+      "\u5c71\u897f\u6c7e\u9152",
+      212570980037.54
+    ],
+    [
+      "600845.SS",
+      "\u5b9d\u4fe1\u8f6f\u4ef6",
+      45326358631.64
+    ],
+    [
+      "600875.SS",
+      "\u4e1c\u65b9\u7535\u6c14",
+      212570980037.54
+    ],
+    [
+      "600886.SS",
+      "\u56fd\u6295\u7535\u529b",
+      212570980037.54
+    ],
+    [
+      "600887.SS",
+      "\u4f0a\u5229\u80a1\u4efd",
+      208736902011.0
+    ],
+    [
+      "600893.SS",
+      "\u822a\u53d1\u52a8\u529b",
+      212570980037.54
+    ],
+    [
+      "600900.SS",
+      "\u957f\u6c5f\u7535\u529b",
+      212570980037.54
+    ],
+    [
+      "600905.SS",
+      "\u4e09\u5ce1\u80fd\u6e90",
+      212570980037.54
+    ],
+    [
+      "600918.SS",
+      "\u4e2d\u6cf0\u8bc1\u5238",
+      39670890202.32
+    ],
+    [
+      "600919.SS",
+      "\u6c5f\u82cf\u94f6\u884c",
+      249027467362.53
+    ],
+    [
+      "600926.SS",
+      "\u676d\u5dde\u94f6\u884c",
+      129177223193.14
+    ],
+    [
+      "600930.SS",
+      "\u534e\u7535\u65b0\u80fd",
+      212570980037.54
+    ],
+    [
+      "600938.SS",
+      "\u4e2d\u56fd\u6d77\u6cb9",
+      212570980037.54
+    ],
+    [
+      "600941.SS",
+      "\u4e2d\u56fd\u79fb\u52a8",
+      2336851879938.98
+    ],
+    [
+      "600958.SS",
+      "\u4e1c\u65b9\u8bc1\u5238",
+      67548328450.79
+    ],
+    [
+      "600989.SS",
+      "\u5b9d\u4e30\u80fd\u6e90",
+      144247191759.49
+    ],
+    [
+      "600999.SS",
+      "\u62db\u5546\u8bc1\u5238",
+      135665821491.06
+    ],
+    [
+      "601006.SS",
+      "\u5927\u79e6\u94c1\u8def",
+      212570980037.54
+    ],
+    [
+      "601009.SS",
+      "\u5357\u4eac\u94f6\u884c",
+      166908157807.5
+    ],
+    [
+      "601012.SS",
+      "\u9686\u57fa\u7eff\u80fd",
+      83358768163.0
+    ],
+    [
+      "601018.SS",
+      "\u5b81\u6ce2\u6e2f",
+      70619432114.75
+    ],
+    [
+      "601021.SS",
+      "\u6625\u79cb\u822a\u7a7a",
+      44514170746.5
+    ],
+    [
+      "601058.SS",
+      "\u8d5b\u8f6e\u8f6e\u80ce",
+      41430064517.71
+    ],
+    [
+      "601059.SS",
+      "\u4fe1\u8fbe\u8bc1\u5238",
+      212570980037.54
+    ],
+    [
+      "601066.SS",
+      "\u4e2d\u4fe1\u5efa\u6295",
+      140176580439.72
+    ],
+    [
+      "601077.SS",
+      "\u6e1d\u519c\u5546\u884c",
+      82338250000.0
+    ],
+    [
+      "601088.SS",
+      "\u4e2d\u56fd\u795e\u534e",
+      212570980037.54
+    ],
+    [
+      "601100.SS",
+      "\u6052\u7acb\u6db2\u538b",
+      126037173248.0
+    ],
+    [
+      "601111.SS",
+      "\u4e2d\u56fd\u56fd\u822a",
+      212570980037.54
+    ],
+    [
+      "601117.SS",
+      "\u4e2d\u56fd\u5316\u5b66",
+      42128369150.07
+    ],
+    [
+      "601127.SS",
+      "\u8d5b\u529b\u65af",
+      212570980037.54
+    ],
+    [
+      "601136.SS",
+      "\u9996\u521b\u8bc1\u5238",
+      35260004977.32
+    ],
+    [
+      "601138.SS",
+      "\u5de5\u4e1a\u5bcc\u8054",
+      812814001784.83
+    ],
+    [
+      "601166.SS",
+      "\u5174\u4e1a\u94f6\u884c",
+      212570980037.54
+    ],
+    [
+      "601169.SS",
+      "\u5317\u4eac\u94f6\u884c",
+      212570980037.54
+    ],
+    [
+      "601186.SS",
+      "\u4e2d\u56fd\u94c1\u5efa",
+      77946565101.89
+    ],
+    [
+      "601211.SS",
+      "\u56fd\u6cf0\u6d77\u901a",
+      212570980037.54
+    ],
+    [
+      "601225.SS",
+      "\u9655\u897f\u7164\u4e1a",
+      265061301479.34
+    ],
+    [
+      "601229.SS",
+      "\u4e0a\u6d77\u94f6\u884c",
+      212570980037.54
+    ],
+    [
+      "601236.SS",
+      "\u7ea2\u5854\u8bc1\u5238",
+      212570980037.54
+    ],
+    [
+      "601238.SS",
+      "\u5e7f\u6c7d\u96c6\u56e2",
+      46090737673.51
+    ],
+    [
+      "601288.SS",
+      "\u519c\u4e1a\u94f6\u884c",
+      2775365398534.32
+    ],
+    [
+      "601298.SS",
+      "\u9752\u5c9b\u6e2f",
+      64975912485.69
+    ],
+    [
+      "601318.SS",
+      "\u4e2d\u56fd\u5e73\u5b89",
+      993747412026.65
+    ],
+    [
+      "601319.SS",
+      "\u4e2d\u56fd\u4eba\u4fdd",
+      212570980037.54
+    ],
+    [
+      "601328.SS",
+      "\u4ea4\u901a\u94f6\u884c",
+      793506741872.81
+    ],
+    [
+      "601336.SS",
+      "\u65b0\u534e\u4fdd\u9669",
+      160407080459.94
+    ],
+    [
+      "601360.SS",
+      "\u4e09\u516d\u96f6",
+      212570980037.54
+    ],
+    [
+      "601377.SS",
+      "\u5174\u4e1a\u8bc1\u5238",
+      44993494131.18
+    ],
+    [
+      "601390.SS",
+      "\u4e2d\u56fd\u4e2d\u94c1",
+      103522124441.51
+    ],
+    [
+      "601398.SS",
+      "\u5de5\u5546\u94f6\u884c",
+      3286065785531.32
+    ],
+    [
+      "601456.SS",
+      "\u56fd\u8054\u6c11\u751f",
+      45286462222.66
+    ],
+    [
+      "601600.SS",
+      "\u4e2d\u56fd\u94dd\u4e1a",
+      136550432666.73
+    ],
+    [
+      "601601.SS",
+      "\u4e2d\u56fd\u592a\u4fdd",
+      314200350452.35
+    ],
+    [
+      "601607.SS",
+      "\u4e0a\u6d77\u533b\u836f",
+      59519204205.19
+    ],
+    [
+      "601618.SS",
+      "\u4e2d\u56fd\u4e2d\u51b6",
+      52142879913.74
+    ],
+    [
+      "601628.SS",
+      "\u4e2d\u56fd\u4eba\u5bff",
+      212570980037.54
+    ],
+    [
+      "601633.SS",
+      "\u957f\u57ce\u6c7d\u8f66",
+      107246013760.18
+    ],
+    [
+      "601658.SS",
+      "\u90ae\u50a8\u94f6\u884c",
+      708560827055.96
+    ],
+    [
+      "601668.SS",
+      "\u4e2d\u56fd\u5efa\u7b51",
+      212570980037.54
+    ],
+    [
+      "601669.SS",
+      "\u4e2d\u56fd\u7535\u5efa",
+      75622837176.32
+    ],
+    [
+      "601688.SS",
+      "\u534e\u6cf0\u8bc1\u5238",
+      155984212420.34
+    ],
+    [
+      "601689.SS",
+      "\u62d3\u666e\u96c6\u56e2",
+      94381852736.35
+    ],
+    [
+      "601698.SS",
+      "\u4e2d\u56fd\u536b\u901a",
+      84487708240.0
+    ],
+    [
+      "601728.SS",
+      "\u4e2d\u56fd\u7535\u4fe1",
+      641464090944.29
+    ],
+    [
+      "601766.SS",
+      "\u4e2d\u56fd\u4e2d\u8f66",
+      212570980037.54
+    ],
+    [
+      "601788.SS",
+      "\u5149\u5927\u8bc1\u5238",
+      61185154080.18
+    ],
+    [
+      "601800.SS",
+      "\u4e2d\u56fd\u4ea4\u5efa",
+      94688514343.39
+    ],
+    [
+      "601808.SS",
+      "\u4e2d\u6d77\u6cb9\u670d",
+      56543367020.22
+    ],
+    [
+      "601816.SS",
+      "\u4eac\u6caa\u9ad8\u94c1",
+      264198673263.92
+    ],
+    [
+      "601818.SS",
+      "\u5149\u5927\u94f6\u884c",
+      192618895895.38
+    ],
+    [
+      "601825.SS",
+      "\u6caa\u519c\u5546\u884c",
+      93068885215.19
+    ],
+    [
+      "601838.SS",
+      "\u6210\u90fd\u94f6\u884c",
+      212570980037.54
+    ],
+    [
+      "601857.SS",
+      "\u4e2d\u56fd\u77f3\u6cb9",
+      212570980037.54
+    ],
+    [
+      "601868.SS",
+      "\u4e2d\u56fd\u80fd\u5efa",
+      99982813707.27
+    ],
+    [
+      "601872.SS",
+      "\u62db\u5546\u8f6e\u8239",
+      124590131550.01
+    ],
+    [
+      "601877.SS",
+      "\u6b63\u6cf0\u7535\u5668",
+      49125432102.99
+    ],
+    [
+      "601878.SS",
+      "\u6d59\u5546\u8bc1\u5238",
+      212570980037.54
+    ],
+    [
+      "601881.SS",
+      "\u4e2d\u56fd\u94f6\u6cb3",
+      212570980037.54
+    ],
+    [
+      "601888.SS",
+      "\u4e2d\u56fd\u4e2d\u514d",
+      103037935893.01
+    ],
+    [
+      "601898.SS",
+      "\u4e2d\u7164\u80fd\u6e90",
+      177400917809.33
+    ],
+    [
+      "601899.SS",
+      "\u7d2b\u91d1\u77ff\u4e1a",
+      212570980037.54
+    ],
+    [
+      "601901.SS",
+      "\u65b9\u6b63\u8bc1\u5238",
+      54249549449.17
+    ],
+    [
+      "601916.SS",
+      "\u6d59\u5546\u94f6\u884c",
+      212570980037.54
+    ],
+    [
+      "601919.SS",
+      "\u4e2d\u8fdc\u6d77\u63a7",
+      94821849665.7
+    ],
+    [
+      "601939.SS",
+      "\u5efa\u8bbe\u94f6\u884c",
+      3251692821369.47
+    ],
+    [
+      "601985.SS",
+      "\u4e2d\u56fd\u6838\u7535",
+      212570980037.54
+    ],
+    [
+      "601988.SS",
+      "\u4e2d\u56fd\u94f6\u884c",
+      2419815286471.71
+    ],
+    [
+      "601995.SS",
+      "\u4e2d\u91d1\u516c\u53f8",
+      207088285125.9
+    ],
+    [
+      "601998.SS",
+      "\u4e2d\u4fe1\u94f6\u884c",
+      530854845875.87
+    ],
+    [
+      "603019.SS",
+      "\u4e2d\u79d1\u66d9\u5149",
+      107316016644.67
+    ],
+    [
+      "603195.SS",
+      "\u516c\u725b\u96c6\u56e2",
+      72155871793.07
+    ],
+    [
+      "603259.SS",
+      "\u836f\u660e\u5eb7\u5fb7",
+      212570980037.54
+    ],
+    [
+      "603260.SS",
+      "\u5408\u76db\u7845\u4e1a",
+      212570980037.54
+    ],
+    [
+      "603288.SS",
+      "\u6d77\u5929\u5473\u4e1a",
+      212570980037.54
+    ],
+    [
+      "603296.SS",
+      "\u534e\u52e4\u6280\u672f",
+      95707802515.31
+    ],
+    [
+      "603369.SS",
+      "\u4eca\u4e16\u7f18",
+      40633213396.08
+    ],
+    [
+      "603392.SS",
+      "\u4e07\u6cf0\u751f\u7269",
+      26526960449.13
+    ],
+    [
+      "603501.SS",
+      "\u8c6a\u5a01\u96c6\u56e2",
+      109084816908.7
+    ],
+    [
+      "603799.SS",
+      "\u534e\u53cb\u94b4\u4e1a",
+      59835470259.52
+    ],
+    [
+      "603893.SS",
+      "\u745e\u82af\u5fae",
+      87850593983.29
+    ],
+    [
+      "603986.SS",
+      "\u5146\u6613\u521b\u65b0",
+      212570980037.54
+    ],
+    [
+      "603993.SS",
+      "\u6d1b\u9633\u94bc\u4e1a",
+      250216853180.13
+    ],
+    [
+      "605117.SS",
+      "\u5fb7\u4e1a\u80a1\u4efd",
+      212570980037.54
+    ],
+    [
+      "605499.SS",
+      "\u4e1c\u9e4f\u996e\u6599",
+      212570980037.54
+    ],
+    [
+      "688008.SS",
+      "\u6f9c\u8d77\u79d1\u6280",
+      212570980037.54
+    ],
+    [
+      "688009.SS",
+      "\u4e2d\u56fd\u901a\u53f7",
+      212570980037.54
+    ],
+    [
+      "688012.SS",
+      "\u4e2d\u5fae\u516c\u53f8",
+      248301482395.21
+    ],
+    [
+      "688036.SS",
+      "\u4f20\u97f3\u63a7\u80a1",
+      212570980037.54
+    ],
+    [
+      "688041.SS",
+      "\u6d77\u5149\u4fe1\u606f",
+      378805553872.55
+    ],
+    [
+      "688047.SS",
+      "\u9f99\u82af\u4e2d\u79d1",
+      212570980037.54
+    ],
+    [
+      "688082.SS",
+      "\u76db\u7f8e\u4e0a\u6d77",
+      212570980037.54
+    ],
+    [
+      "688111.SS",
+      "\u91d1\u5c71\u529e\u516c",
+      101442614894.01
+    ],
+    [
+      "688126.SS",
+      "\u6caa\u7845\u4ea7\u4e1a",
+      212570980037.54
+    ],
+    [
+      "688169.SS",
+      "\u77f3\u5934\u79d1\u6280",
+      35833525915.2
+    ],
+    [
+      "688187.SS",
+      "\u65f6\u4ee3\u7535\u6c14",
+      61252276429.97
+    ],
+    [
+      "688223.SS",
+      "\u6676\u79d1\u80fd\u6e90",
+      38604069178.69
+    ],
+    [
+      "688256.SS",
+      "\u5bd2\u6b66\u7eaa",
+      212570980037.54
+    ],
+    [
+      "688271.SS",
+      "\u8054\u5f71\u533b\u7597",
+      212570980037.54
+    ],
+    [
+      "688303.SS",
+      "\u5927\u5168\u80fd\u6e90",
+      212570980037.54
+    ],
+    [
+      "688396.SS",
+      "\u534e\u6da6\u5fae",
+      62704824986.79
+    ],
+    [
+      "688472.SS",
+      "\u963f\u7279\u65af",
+      27833589969.27
+    ],
+    [
+      "688506.SS",
+      "\u767e\u5229\u5929\u6052",
+      212570980037.54
+    ],
+    [
+      "688981.SS",
+      "\u4e2d\u82af\u56fd\u9645",
+      1083234210339.04
+    ]
+  ],
+  "^STOXX50E": [
+    [
+      "ADS.DE",
+      "Adidas",
+      28047530594.22
+    ],
+    [
+      "ADYEN.AS",
+      "Adyen",
+      25957278111.76
+    ],
+    [
+      "AD.AS",
+      "Ahold Delhaize",
+      30276056391.74
+    ],
+    [
+      "AI.PA",
+      "Air Liquide",
+      120013975954.97
+    ],
+    [
+      "AIR.PA",
+      "Airbus",
+      93269342280.36
+    ],
+    [
+      "ALV.DE",
+      "Allianz",
+      171214557133.24
+    ],
+    [
+      "ABI.BR",
+      "Anheuser-Busch InBev",
+      142446774231.87
+    ],
+    [
+      "ARGX.BR",
+      "Argenx",
+      55113356788.9
+    ],
+    [
+      "ASML.AS",
+      "ASML Holding",
+      93269342280.36
+    ],
+    [
+      "CS.PA",
+      "Axa",
+      91898145898.97
+    ],
+    [
+      "BAS.DE",
+      "BASF",
+      43216972410.23
+    ],
+    [
+      "BAYN.DE",
+      "Bayer",
+      93269342280.36
+    ],
+    [
+      "BBVA.MC",
+      "BBVA",
+      93269342280.36
+    ],
+    [
+      "SAN.MC",
+      "Banco Santander",
+      93269342280.36
+    ],
+    [
+      "BMW.DE",
+      "BMW",
+      31330086683.0
+    ],
+    [
+      "BNP.PA",
+      "BNP Paribas",
+      100722401672.36
+    ],
+    [
+      "BN.PA",
+      "Danone",
+      44107661591.31
+    ],
+    [
+      "DBK.DE",
+      "Deutsche Bank",
+      93269342280.36
+    ],
+    [
+      "DB1.DE",
+      "Deutsche B\u00f6rse",
+      93269342280.36
+    ],
+    [
+      "DHL.DE",
+      "Deutsche Post",
+      64446027751.02
+    ],
+    [
+      "DTE.DE",
+      "Deutsche Telekom",
+      93269342280.36
+    ],
+    [
+      "ENEL.MI",
+      "Enel",
+      93789958877.61
+    ],
+    [
+      "ENGI.PA",
+      "Engie",
+      62498957375.57
+    ],
+    [
+      "ENI.MI",
+      "Eni",
+      67336936206.65
+    ],
+    [
+      "EL.PA",
+      "EssilorLuxottica",
+      80009554366.7
+    ],
+    [
+      "RACE.MI",
+      "Ferrari",
+      63995745764.59
+    ],
+    [
+      "RMS.PA",
+      "Herm\u00e8s",
+      130230712590.0
+    ],
+    [
+      "IBE.MC",
+      "Iberdrola",
+      93269342280.36
+    ],
+    [
+      "ITX.MC",
+      "Inditex",
+      93269342280.36
+    ],
+    [
+      "IFX.DE",
+      "Infineon Technologies",
+      61982731165.7
+    ],
+    [
+      "INGA.AS",
+      "ING Group",
+      78390459000.06
+    ],
+    [
+      "ISP.MI",
+      "Intesa Sanpaolo",
+      100260268767.33
+    ],
+    [
+      "OR.PA",
+      "L'Or\u00e9al",
+      233031980903.89
+    ],
+    [
+      "MC.PA",
+      "LVMH Mo\u00ebt Hennessy Louis Vuitton",
+      191002320749.06
+    ],
+    [
+      "MBG.DE",
+      "Mercedes-Benz Group",
+      93269342280.36
+    ],
+    [
+      "MUV2.DE",
+      "Munich Re",
+      93269342280.36
+    ],
+    [
+      "NOKIA.HE",
+      "Nokia",
+      38922157957.02
+    ],
+    [
+      "NDA-FI.HE",
+      "Nordea",
+      56200558730.9
+    ],
+    [
+      "PRX.AS",
+      "Prosus",
+      65645519305.83
+    ],
+    [
+      "RHM.DE",
+      "Rheinmetall",
+      34469030192.44
+    ],
+    [
+      "SAF.PA",
+      "Safran",
+      125309993807.0
+    ],
+    [
+      "SGO.PA",
+      "Saint-Gobain",
+      35986105171.76
+    ],
+    [
+      "SAN.PA",
+      "Sanofi",
+      93269342280.36
+    ],
+    [
+      "SAP.DE",
+      "SAP",
+      212789092915.99
+    ],
+    [
+      "SU.PA",
+      "Schneider Electric",
+      138534512990.75
+    ],
+    [
+      "SIE.DE",
+      "Siemens",
+      200912068621.7
+    ],
+    [
+      "ENR.DE",
+      "Siemens Energy",
+      106509223876.72
+    ],
+    [
+      "TTE.PA",
+      "TotalEnergies",
+      169046611247.29
+    ],
+    [
+      "DG.PA",
+      "Vinci SA",
+      62050996294.76
+    ],
+    [
+      "UCG.MI",
+      "UniCredit",
+      93269342280.36
+    ]
+  ],
+  "^FCHI": [
+    [
+      "AC.PA",
+      "Accor",
+      67299477412.37
+    ],
+    [
+      "AI.PA",
+      "Air Liquide",
+      120013975954.97
+    ],
+    [
+      "AIR.PA",
+      "Airbus",
+      67299477412.37
+    ],
+    [
+      "MT.AS",
+      "ArcelorMittal",
+      39642014539.65
+    ],
+    [
+      "CS.PA",
+      "Axa",
+      91898145898.97
+    ],
+    [
+      "BNP.PA",
+      "BNP Paribas",
+      100722401672.36
+    ],
+    [
+      "EN.PA",
+      "Bouygues",
+      16509305522.64
+    ],
+    [
+      "BVI.PA",
+      "Bureau Veritas",
+      13115746089.61
+    ],
+    [
+      "CAP.PA",
+      "Capgemini",
+      19155348558.36
+    ],
+    [
+      "CA.PA",
+      "Carrefour",
+      67299477412.37
+    ],
+    [
+      "ACA.PA",
+      "Cr\u00e9dit Agricole",
+      46711018907.78
+    ],
+    [
+      "BN.PA",
+      "Danone",
+      44107661591.31
+    ],
+    [
+      "DSY.PA",
+      "Dassault Syst\u00e8mes",
+      28847731279.04
+    ],
+    [
+      "FGR.PA",
+      "Eiffage",
+      10544799850.46
+    ],
+    [
+      "ENGI.PA",
+      "Engie",
+      62498957375.57
+    ],
+    [
+      "EL.PA",
+      "EssilorLuxottica",
+      80009554366.7
+    ],
+    [
+      "ERF.PA",
+      "Eurofins Scientific",
+      14654889989.24
+    ],
+    [
+      "ENX.PA",
+      "Euronext",
+      67299477412.37
+    ],
+    [
+      "RMS.PA",
+      "Herm\u00e8s",
+      130230712590.0
+    ],
+    [
+      "KER.PA",
+      "Kering",
+      67299477412.37
+    ],
+    [
+      "OR.PA",
+      "L'Or\u00e9al",
+      233031980903.89
+    ],
+    [
+      "LR.PA",
+      "Legrand",
+      34767125787.94
+    ],
+    [
+      "MC.PA",
+      "LVMH",
+      191002320749.06
+    ],
+    [
+      "ML.PA",
+      "Michelin",
+      67299477412.37
+    ],
+    [
+      "ORA.PA",
+      "Orange",
+      39943663091.93
+    ],
+    [
+      "RI.PA",
+      "Pernod Ricard",
+      67299477412.37
+    ],
+    [
+      "PUB.PA",
+      "Publicis",
+      67299477412.37
+    ],
+    [
+      "RNO.PA",
+      "Renault",
+      7853594143.64
+    ],
+    [
+      "SAF.PA",
+      "Safran",
+      125309993807.0
+    ],
+    [
+      "SGO.PA",
+      "Saint-Gobain",
+      35986105171.76
+    ],
+    [
+      "SAN.PA",
+      "Sanofi",
+      67299477412.37
+    ],
+    [
+      "SU.PA",
+      "Schneider Electric",
+      138534512990.75
+    ],
+    [
+      "GLE.PA",
+      "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+      46038879269.03
+    ],
+    [
+      "STLAP.PA",
+      "Stellantis",
+      9277281065.14
+    ],
+    [
+      "STMPA.PA",
+      "STMicroelectronics",
+      34957854793.24
+    ],
+    [
+      "HO.PA",
+      "Thales",
+      47398962584.35
+    ],
+    [
+      "TTE.PA",
+      "TotalEnergies",
+      169046611247.29
+    ],
+    [
+      "URW.PA",
+      "Unibail-Rodamco-Westfield",
+      67299477412.37
+    ],
+    [
+      "VIE.PA",
+      "Veolia",
+      25122176284.61
+    ],
+    [
+      "DG.PA",
+      "Vinci",
+      62050996294.76
+    ]
+  ],
+  "^IBEX": [
+    [
+      "ACS.MC",
+      "ACS",
+      22513794420.91
+    ],
+    [
+      "ACX.MC",
+      "Acerinox",
+      3662633562.78
+    ],
+    [
+      "AMS.MC",
+      "Amadeus IT Group",
+      25468309166.06
+    ],
+    [
+      "ANA.MC",
+      "Acciona",
+      15383102549.74
+    ],
+    [
+      "ANE.MC",
+      "Acciona Energ\u00eda",
+      6140475618.76
+    ],
+    [
+      "BBVA.MC",
+      "BBVA",
+      15383102549.74
+    ],
+    [
+      "BKT.MC",
+      "Bankinter",
+      15383102549.74
+    ],
+    [
+      "CABK.MC",
+      "CaixaBank",
+      15383102549.74
+    ],
+    [
+      "CLNX.MC",
+      "Cellnex Telecom",
+      15383102549.74
+    ],
+    [
+      "COL.MC",
+      "Inmobiliaria Colonial",
+      3065343486.04
+    ],
+    [
+      "AENA.MC",
+      "AENA",
+      42180001258.85
+    ],
+    [
+      "ELE.MC",
+      "Endesa",
+      43315446979.05
+    ],
+    [
+      "ENG.MC",
+      "Enag\u00e1s",
+      4659334691.4
+    ],
+    [
+      "FDR.MC",
+      "Fluidra",
+      3480334469.62
+    ],
+    [
+      "FER.MC",
+      "Ferrovial",
+      39043643984.18
+    ],
+    [
+      "GRF.MC",
+      "Grifols",
+      7476164552.24
+    ],
+    [
+      "IAG.MC",
+      "International Airlines Group",
+      15383102549.74
+    ],
+    [
+      "IBE.MC",
+      "Iberdrola",
+      15383102549.74
+    ],
+    [
+      "IDR.MC",
+      "Indra",
+      9026553013.18
+    ],
+    [
+      "ITX.MC",
+      "Inditex",
+      15383102549.74
+    ],
+    [
+      "LOG.MC",
+      "Logista",
+      4832050781.66
+    ],
+    [
+      "MAP.MC",
+      "Mapfre",
+      12473719661.93
+    ],
+    [
+      "MRL.MC",
+      "Merlin Properties",
+      6916272649.29
+    ],
+    [
+      "MTS.MC",
+      "ArcelorMittal",
+      15383102549.74
+    ],
+    [
+      "NTGY.MC",
+      "Naturgy",
+      27717695715.0
+    ],
+    [
+      "PUIG.MC",
+      "Puig",
+      11265842300.0
+    ],
+    [
+      "RED.MC",
+      "Redeia Corporaci\u00f3n",
+      8935707832.38
+    ],
+    [
+      "REP.MC",
+      "Repsol",
+      29564561630.59
+    ],
+    [
+      "ROVI.MC",
+      "Laboratorios Rovi\u00a0[es]",
+      3296174121.27
+    ],
+    [
+      "SAB.MC",
+      "Banco Sabadell",
+      16649528715.77
+    ],
+    [
+      "SAN.MC",
+      "Santander",
+      15383102549.74
+    ],
+    [
+      "SCYR.MC",
+      "Sacyr",
+      3312515945.49
+    ],
+    [
+      "SLR.MC",
+      "Solaria",
+      15383102549.74
+    ],
+    [
+      "TEF.MC",
+      "Telef\u00f3nica",
+      18815254087.52
+    ],
+    [
+      "UNI.MC",
+      "Unicaja",
+      15383102549.74
+    ]
+  ],
+  "^AEX": [
+    [
+      "ABN.AS",
+      "ABN AMRO",
+      38595317822.93
+    ],
+    [
+      "ADYEN.AS",
+      "Adyen",
+      25957278111.76
+    ],
+    [
+      "AGN.AS",
+      "Aegon",
+      38595317822.93
+    ],
+    [
+      "AD.AS",
+      "Ahold Delhaize",
+      30276056391.74
+    ],
+    [
+      "AKZA.AS",
+      "AkzoNobel",
+      10469112313.84
+    ],
+    [
+      "MT.AS",
+      "ArcelorMittal",
+      39642014539.65
+    ],
+    [
+      "ASM.AS",
+      "ASM International",
+      33178855800.0
+    ],
+    [
+      "ASML.AS",
+      "ASML Holding",
+      38595317822.93
+    ],
+    [
+      "ASRNL.AS",
+      "ASR Nederland",
+      15732958551.84
+    ],
+    [
+      "BESI.AS",
+      "BE Semiconductors",
+      12207812614.22
+    ],
+    [
+      "DSFIR.AS",
+      "DSM Firmenich AG",
+      25853420995.73
+    ],
+    [
+      "EXO.AS",
+      "Exor",
+      14265689962.5
+    ],
+    [
+      "HEIA.AS",
+      "Heineken",
+      46358221384.64
+    ],
+    [
+      "IMCD.AS",
+      "IMCD",
+      6090487920.4
+    ],
+    [
+      "INGA.AS",
+      "ING Group",
+      78390459000.06
+    ],
+    [
+      "KPN.AS",
+      "KPN",
+      16163540943.2
+    ],
+    [
+      "NN.AS",
+      "NN Group",
+      20198173729.83
+    ],
+    [
+      "PHIA.AS",
+      "Philips",
+      26102294545.86
+    ],
+    [
+      "PRX.AS",
+      "Prosus",
+      65645519305.83
+    ],
+    [
+      "RAND.AS",
+      "Randstad",
+      7172423209.08
+    ],
+    [
+      "REN.AS",
+      "RELX",
+      38595317822.93
+    ],
+    [
+      "SHELL.AS",
+      "Shell plc",
+      240851074806.54
+    ],
+    [
+      "UMG.AS",
+      "Universal Music Group",
+      38595317822.93
+    ],
+    [
+      "UNA.AS",
+      "Unilever",
+      38595317822.93
+    ],
+    [
+      "WKL.AS",
+      "Wolters Kluwer",
+      18755644508.92
+    ]
+  ],
+  "^SSMI": [
+    [
+      "NOVN.SW",
+      "Novartis",
+      54241248941.73
+    ],
+    [
+      "ROG.SW",
+      "Roche Holding",
+      54241248941.73
+    ],
+    [
+      "NESN.SW",
+      "Nestl\u00e9",
+      54241248941.73
+    ],
+    [
+      "ABBN.SW",
+      "ABB",
+      122737859492.5
+    ],
+    [
+      "UBSG.SW",
+      "UBS Group",
+      114937606377.3
+    ],
+    [
+      "CFR.SW",
+      "Richemont",
+      103095334667.45
+    ],
+    [
+      "ZURN.SW",
+      "Zurich Insurance",
+      95387211536.69
+    ],
+    [
+      "HOLN.SW",
+      "Holcim",
+      41241006925.76
+    ],
+    [
+      "SREN.SW",
+      "Swiss Re",
+      44842523799.27
+    ],
+    [
+      "LONN.SW",
+      "Lonza Group",
+      46222909899.61
+    ],
+    [
+      "SDZ.SW",
+      "Sandoz Group",
+      35463486493.18
+    ],
+    [
+      "GIVN.SW",
+      "Givaudan",
+      37636079409.0
+    ],
+    [
+      "ALC.SW",
+      "Alcon",
+      30466967120.36
+    ],
+    [
+      "SIKA.SW",
+      "Sika",
+      29873786184.58
+    ],
+    [
+      "SLHN.SW",
+      "Swiss Life",
+      54241248941.73
+    ],
+    [
+      "GEBN.SW",
+      "Geberit",
+      19007325537.4
+    ],
+    [
+      "PGHN.SW",
+      "Partners Group",
+      54241248941.73
+    ],
+    [
+      "LOGN.SW",
+      "Logitech",
+      11958139586.8
+    ],
+    [
+      "SCMN.SW",
+      "Swisscom",
+      54241248941.73
+    ],
+    [
+      "KNIN.SW",
+      "Kuehne + Nagel",
+      26507248154.37
+    ]
+  ],
+  "SMH": [
+    [
+      "NVDA",
+      "NVIDIA",
+      3985462423690.8
+    ],
+    [
+      "TSM",
+      "TSMC",
+      1885801612274.12
+    ],
+    [
+      "AVGO",
+      "Broadcom",
+      1496771585898.9
+    ],
+    [
+      "ASML",
+      "ASML",
+      533333374316.3
+    ],
+    [
+      "AMD",
+      "AMD",
+      617376204142.76
+    ],
+    [
+      "QCOM",
+      "Qualcomm",
+      617376204142.76
+    ],
+    [
+      "TXN",
+      "Texas Instruments",
+      266080780546.92
+    ],
+    [
+      "AMAT",
+      "Applied Materials",
+      275275141178.42
+    ],
+    [
+      "LRCX",
+      "Lam Research",
+      617376204142.76
+    ],
+    [
+      "ADI",
+      "Analog Devices",
+      183529169868.75
+    ],
+    [
+      "MU",
+      "Micron",
+      800708220943.72
+    ],
+    [
+      "INTC",
+      "Intel",
+      617376204142.76
+    ],
+    [
+      "KLAC",
+      "KLA Corp",
+      617376204142.76
+    ],
+    [
+      "MRVL",
+      "Marvell Technology",
+      130232118703.24
+    ],
+    [
+      "MPWR",
+      "Monolithic Power",
+      617376204142.76
+    ],
+    [
+      "CDNS",
+      "Cadence Design",
+      83446886609.74
+    ],
+    [
+      "SNPS",
+      "Synopsys",
+      81826929604.09
+    ],
+    [
+      "NXPI",
+      "NXP Semi",
+      64533126209.96
+    ],
+    [
+      "ON",
+      "ON Semi",
+      25992524023.73
+    ],
+    [
+      "MCHP",
+      "Microchip",
+      33317371109.28
+    ],
+    [
+      "TER",
+      "Teradyne",
+      617376204142.76
+    ],
+    [
+      "SWKS",
+      "Skyworks",
+      617376204142.76
+    ],
+    [
+      "QRVO",
+      "Qorvo",
+      10072263678.07
+    ],
+    [
+      "ENTG",
+      "Entegris",
+      21635737628.17
+    ],
+    [
+      "ARM",
+      "Arm Holdings",
+      617376204142.76
+    ]
+  ],
+  "XLF": [
+    [
+      "BRK-B",
+      "Berkshire Hathaway",
+      1215989797078.99
+    ],
+    [
+      "JPM",
+      "JPMorgan Chase",
+      295644881388.17
+    ],
+    [
+      "V",
+      "Visa",
+      763858529900.86
+    ],
+    [
+      "MA",
+      "Mastercard",
+      553614979909.56
+    ],
+    [
+      "BAC",
+      "Bank of America",
+      332176057337.29
+    ],
+    [
+      "WFC",
+      "Wells Fargo",
+      295644881388.17
+    ],
+    [
+      "GS",
+      "Goldman Sachs",
+      237560489842.09
+    ],
+    [
+      "MS",
+      "Morgan Stanley",
+      295644881388.17
+    ],
+    [
+      "SPGI",
+      "S&P Global",
+      131023201522.83
+    ],
+    [
+      "AXP",
+      "American Express",
+      205792410231.48
+    ],
+    [
+      "BLK",
+      "BlackRock",
+      176740696819.0
+    ],
+    [
+      "PGR",
+      "Progressive",
+      133078972352.6
+    ],
+    [
+      "C",
+      "Citigroup",
+      189272634222.01
+    ],
+    [
+      "CB",
+      "Chubb",
+      140861151905.2
+    ],
+    [
+      "MMC",
+      "Marsh McLennan",
+      295644881388.17
+    ],
+    [
+      "AON",
+      "Aon",
+      295644881388.17
+    ],
+    [
+      "ICE",
+      "Intercontinental Exchange",
+      96229831326.68
+    ],
+    [
+      "MCO",
+      "Moody's",
+      82865288936.94
+    ],
+    [
+      "USB",
+      "U.S. Bancorp",
+      89456768405.49
+    ],
+    [
+      "PNC",
+      "PNC Financial",
+      86152411031.56
+    ]
+  ],
+  "XLE": [
+    [
+      "XOM",
+      "ExxonMobil",
+      640029976566.0
+    ],
+    [
+      "CVX",
+      "Chevron",
+      402289968869.77
+    ],
+    [
+      "COP",
+      "ConocoPhillips",
+      156292874071.39
+    ],
+    [
+      "EOG",
+      "EOG Resources",
+      75356495217.41
+    ],
+    [
+      "SLB",
+      "Schlumberger",
+      155718676385.95
+    ],
+    [
+      "MPC",
+      "Marathon Petroleum",
+      155718676385.95
+    ],
+    [
+      "PSX",
+      "Phillips 66",
+      155718676385.95
+    ],
+    [
+      "VLO",
+      "Valero Energy",
+      155718676385.95
+    ],
+    [
+      "WMB",
+      "Williams Companies",
+      155718676385.95
+    ],
+    [
+      "OXY",
+      "Occidental Petroleum",
+      52694453824.36
+    ],
+    [
+      "KMI",
+      "Kinder Morgan",
+      155718676385.95
+    ],
+    [
+      "HES",
+      "Hess Corp",
+      155718676385.95
+    ],
+    [
+      "BKR",
+      "Baker Hughes",
+      45721333806.11
+    ],
+    [
+      "HAL",
+      "Halliburton",
+      155718676385.95
+    ],
+    [
+      "FANG",
+      "Diamondback Energy",
+      48351869209.25
+    ],
+    [
+      "TRGP",
+      "Targa Resources",
+      59489388272.81
+    ],
+    [
+      "DVN",
+      "Devon Energy",
+      46671301864.03
+    ],
+    [
+      "CTRA",
+      "Coterra Energy",
+      155718676385.95
+    ],
+    [
+      "EQT",
+      "EQT Corp",
+      30289102158.34
+    ]
+  ],
+  "FXI": [
+    [
+      "0700.HK",
+      "Tencent",
+      3075974011461.36
+    ],
+    [
+      "9988.HK",
+      "Alibaba",
+      960340622896.44
+    ],
+    [
+      "3690.HK",
+      "Meituan",
+      396232183765.44
+    ],
+    [
+      "0939.HK",
+      "China Construction Bank",
+      960340622896.44
+    ],
+    [
+      "0941.HK",
+      "China Mobile",
+      1707591085436.25
+    ],
+    [
+      "1398.HK",
+      "ICBC",
+      2738982065335.24
+    ],
+    [
+      "1299.HK",
+      "AIA Group",
+      762432372728.0
+    ],
+    [
+      "2318.HK",
+      "Ping An Insurance",
+      909003641964.03
+    ],
+    [
+      "1810.HK",
+      "Xiaomi",
+      681754681560.5
+    ],
+    [
+      "0883.HK",
+      "CNOOC",
+      991474869116.22
+    ],
+    [
+      "3988.HK",
+      "Bank of China",
+      960340622896.44
+    ],
+    [
+      "1211.HK",
+      "BYD Company",
+      960340622896.44
+    ],
+    [
+      "9618.HK",
+      "JD.com",
+      265105812514.56
+    ],
+    [
+      "2020.HK",
+      "ANTA Sports",
+      222748171022.25
+    ],
+    [
+      "9999.HK",
+      "NetEase",
+      499429338096.0
+    ],
+    [
+      "2388.HK",
+      "BOC Hong Kong",
+      486982273571.46
+    ],
+    [
+      "0388.HK",
+      "HKEX",
+      445686018091.84
+    ],
+    [
+      "2269.HK",
+      "WuXi Biologics",
+      960340622896.44
+    ],
+    [
+      "1088.HK",
+      "China Shenhua",
+      874084185903.47
+    ],
+    [
+      "0267.HK",
+      "CITIC",
+      347628632879.97
+    ]
+  ],
+  "INDA": [
+    [
+      "RELIANCE.NS",
+      "Reliance Industries",
+      18282370529885.0
+    ],
+    [
+      "HDFCBANK.NS",
+      "HDFC Bank",
+      12621684388670.67
+    ],
+    [
+      "ICICIBANK.NS",
+      "ICICI Bank",
+      8764342426719.79
+    ],
+    [
+      "INFY.NS",
+      "Infosys",
+      4469185596293.55
+    ],
+    [
+      "TCS.NS",
+      "Tata Consultancy",
+      8900495294280.0
+    ],
+    [
+      "BHARTIARTL.NS",
+      "Bharti Airtel",
+      13280665668237.0
+    ],
+    [
+      "ITC.NS",
+      "ITC Limited",
+      3772342062181.0
+    ],
+    [
+      "LT.NS",
+      "Larsen & Toubro",
+      8764342426719.79
+    ],
+    [
+      "KOTAKBANK.NS",
+      "Kotak Mahindra",
+      8764342426719.79
+    ],
+    [
+      "AXISBANK.NS",
+      "Axis Bank",
+      4325232830011.1
+    ],
+    [
+      "HINDUNILVR.NS",
+      "Hindustan Unilever",
+      8764342426719.79
+    ],
+    [
+      "SBIN.NS",
+      "State Bank of India",
+      8764342426719.79
+    ],
+    [
+      "BAJFINANCE.NS",
+      "Bajaj Finance",
+      8764342426719.79
+    ],
+    [
+      "HCLTECH.NS",
+      "HCL Tech",
+      8764342426719.79
+    ],
+    [
+      "SUNPHARMA.NS",
+      "Sun Pharma",
+      4462763044200.0
+    ],
+    [
+      "TATAMOTORS.NS",
+      "Tata Motors",
+      8764342426719.79
+    ],
+    [
+      "M&M.NS",
+      "Mahindra & Mahindra",
+      8764342426719.79
+    ],
+    [
+      "NTPC.NS",
+      "NTPC",
+      8764342426719.79
+    ],
+    [
+      "POWERGRID.NS",
+      "Power Grid Corp",
+      8764342426719.79
+    ],
+    [
+      "MARUTI.NS",
+      "Maruti Suzuki",
+      8764342426719.79
+    ]
+  ],
+  "EEM": [
+    [
+      "TSM",
+      "TSMC",
+      1885801612274.12
+    ],
+    [
+      "0700.HK",
+      "Tencent",
+      3075974011461.36
+    ],
+    [
+      "9988.HK",
+      "Alibaba",
+      4343652510136.38
+    ],
+    [
+      "RELIANCE.NS",
+      "Reliance",
+      18282370529885.0
+    ],
+    [
+      "3690.HK",
+      "Meituan",
+      396232183765.44
+    ],
+    [
+      "HDFCBANK.NS",
+      "HDFC Bank",
+      12621684388670.67
+    ],
+    [
+      "INFY.NS",
+      "Infosys",
+      4469185596293.55
+    ],
+    [
+      "ICICIBANK.NS",
+      "ICICI Bank",
+      4343652510136.38
+    ],
+    [
+      "0941.HK",
+      "China Mobile",
+      1707591085436.25
+    ],
+    [
+      "1211.HK",
+      "BYD",
+      4343652510136.38
+    ],
+    [
+      "1810.HK",
+      "Xiaomi",
+      681754681560.5
+    ],
+    [
+      "VALE",
+      "Vale ADR",
+      4343652510136.38
+    ],
+    [
+      "ITUB",
+      "Ita\u00fa Unibanco ADR",
+      4343652510136.38
+    ],
+    [
+      "PBR",
+      "Petrobras ADR",
+      101885435187.77
+    ],
+    [
+      "BABA",
+      "Alibaba ADR",
+      214045576829.16
+    ],
+    [
+      "JD",
+      "JD.com ADR",
+      4343652510136.38
+    ]
+  ],
+  "^KS11": [
+    [
+      "005930.KS",
+      "Samsung Electronics",
+      127054047376794.44
+    ],
+    [
+      "000660.KS",
+      "SK Hynix",
+      816590709192000.0
+    ],
+    [
+      "373220.KS",
+      "LG Energy Solution",
+      127054047376794.44
+    ],
+    [
+      "207940.KS",
+      "Samsung Biologics",
+      62577278220000.0
+    ],
+    [
+      "005380.KS",
+      "Hyundai Motor",
+      72360266550000.0
+    ],
+    [
+      "068270.KS",
+      "Celltrion",
+      127054047376794.44
+    ],
+    [
+      "000270.KS",
+      "Kia Corp",
+      37155517710800.0
+    ],
+    [
+      "005490.KS",
+      "POSCO Holdings",
+      127054047376794.44
+    ],
+    [
+      "105560.KS",
+      "KB Financial",
+      52557921205400.0
+    ],
+    [
+      "055550.KS",
+      "Shinhan Financial",
+      40088155211800.0
+    ],
+    [
+      "035420.KS",
+      "NAVER",
+      127054047376794.44
+    ],
+    [
+      "006400.KS",
+      "Samsung SDI",
+      127054047376794.44
+    ],
+    [
+      "051910.KS",
+      "LG Chem",
+      16711733850000.0
+    ],
+    [
+      "035720.KS",
+      "Kakao",
+      13429015154150.0
+    ],
+    [
+      "012330.KS",
+      "Hyundai Mobis",
+      32015829297000.0
+    ]
+  ],
+  "^TWII": [
+    [
+      "2330.TW",
+      "TSMC",
+      1956213581711.37
+    ],
+    [
+      "2454.TW",
+      "MediaTek",
+      1956213581711.37
+    ],
+    [
+      "2317.TW",
+      "Foxconn / Hon Hai",
+      3187820664403.5
+    ],
+    [
+      "2382.TW",
+      "Quanta Computer",
+      1158113948000.0
+    ],
+    [
+      "2881.TW",
+      "Fubon Financial",
+      1961031093367.5
+    ],
+    [
+      "2882.TW",
+      "Cathay Financial",
+      1532932445000.0
+    ],
+    [
+      "2412.TW",
+      "Chunghwa Telecom",
+      1276099956652.5
+    ],
+    [
+      "2308.TW",
+      "Delta Electronics",
+      2818334511965.0
+    ],
+    [
+      "2886.TW",
+      "Mega Financial",
+      1956213581711.37
+    ],
+    [
+      "2891.TW",
+      "CTBC Financial",
+      1375347733162.49
+    ],
+    [
+      "3711.TW",
+      "ASE Technology",
+      2340028301140.0
+    ],
+    [
+      "1303.TW",
+      "Nan Ya Plastics",
+      1956213581711.37
+    ]
+  ],
+  "^AXJO": [
+    [
+      "BHP.AX",
+      "BHP Group",
+      270565628553.67
+    ],
+    [
+      "CBA.AX",
+      "Commonwealth Bank",
+      101174341794.81
+    ],
+    [
+      "CSL.AX",
+      "CSL Limited",
+      98102738619.04
+    ],
+    [
+      "NAB.AX",
+      "National Australia Bank",
+      113995831261.37
+    ],
+    [
+      "WBC.AX",
+      "Westpac Banking",
+      101174341794.81
+    ],
+    [
+      "ANZ.AX",
+      "ANZ Group",
+      101174341794.81
+    ],
+    [
+      "WES.AX",
+      "Wesfarmers",
+      88720949580.57
+    ],
+    [
+      "MQG.AX",
+      "Macquarie Group",
+      101174341794.81
+    ],
+    [
+      "RIO.AX",
+      "Rio Tinto",
+      224181539264.78
+    ],
+    [
+      "GMG.AX",
+      "Goodman Group",
+      57295101804.75
+    ],
+    [
+      "TLS.AX",
+      "Telstra",
+      101174341794.81
+    ],
+    [
+      "WOW.AX",
+      "Woolworths",
+      101174341794.81
+    ],
+    [
+      "FMG.AX",
+      "Fortescue",
+      42120241031.55
+    ],
+    [
+      "WDS.AX",
+      "Woodside Energy",
+      56082454248.0
+    ],
+    [
+      "ALL.AX",
+      "Aristocrat Leisure",
+      38502658090.0
+    ],
+    [
+      "COL.AX",
+      "Coles Group",
+      101174341794.81
+    ],
+    [
+      "SCG.AX",
+      "Scentre Group",
+      101174341794.81
+    ],
+    [
+      "SUN.AX",
+      "Suncorp Group",
+      22176275494.4
+    ]
+  ],
+  "^N225": [
+    [
+      "9984.T",
+      "SoftBank Group",
+      18044004895058.0
+    ],
+    [
+      "6758.T",
+      "Sony Group",
+      15093238786813.68
+    ],
+    [
+      "7203.T",
+      "Toyota Motor",
+      38858056149759.0
+    ],
+    [
+      "6861.T",
+      "Keyence",
+      15093238786813.68
+    ],
+    [
+      "8306.T",
+      "Mitsubishi UFJ",
+      35531966729196.0
+    ],
+    [
+      "6367.T",
+      "Daikin Industries",
+      15093238786813.68
+    ],
+    [
+      "4063.T",
+      "Shin-Etsu Chemical",
+      9912194087562.0
+    ],
+    [
+      "7267.T",
+      "Honda Motor",
+      15093238786813.68
+    ],
+    [
+      "6098.T",
+      "Recruit Holdings",
+      15093238786813.68
+    ],
+    [
+      "2914.T",
+      "Japan Tobacco",
+      15093238786813.68
+    ],
+    [
+      "8035.T",
+      "Tokyo Electron",
+      15093238786813.68
+    ],
+    [
+      "6981.T",
+      "Murata Manufacturing",
+      15093238786813.68
+    ],
+    [
+      "4519.T",
+      "Chugai Pharmaceutical",
+      11643773621200.0
+    ],
+    [
+      "6902.T",
+      "Denso",
+      15093238786813.68
+    ],
+    [
+      "7741.T",
+      "Hoya Corp",
+      7872944297240.0
+    ],
+    [
+      "8766.T",
+      "Tokio Marine",
+      16404808302514.9
+    ],
+    [
+      "4661.T",
+      "Oriental Land",
+      15093238786813.68
+    ],
+    [
+      "2802.T",
+      "Ajinomoto",
+      3847871273729.0
+    ],
+    [
+      "6594.T",
+      "Nidec",
+      15093238786813.68
+    ],
+    [
+      "9433.T",
+      "KDDI",
+      10235084268194.0
+    ],
+    [
+      "8058.T",
+      "Mitsubishi Corp",
+      15093238786813.68
+    ],
+    [
+      "8001.T",
+      "ITOCHU",
+      15246769970718.0
+    ],
+    [
+      "8031.T",
+      "Mitsui & Co",
+      15093238786813.68
+    ],
+    [
+      "4502.T",
+      "Takeda Pharma",
+      11277989212820.0
+    ],
+    [
+      "6501.T",
+      "Hitachi",
+      22057079326464.0
+    ],
+    [
+      "7751.T",
+      "Canon",
+      4046618818880.0
+    ],
+    [
+      "9983.T",
+      "Fast Retailing (Uniqlo)",
+      25788477842600.0
+    ],
+    [
+      "6954.T",
+      "Fanuc",
+      4942737038592.0
+    ],
+    [
+      "6702.T",
+      "Fujitsu",
+      5781444754492.0
+    ],
+    [
+      "7974.T",
+      "Nintendo",
+      15093238786813.68
+    ]
+  ],
+  "^RUT": [
+    [
+      "SMCI",
+      "Supermicro",
+      5487633561.89
+    ],
+    [
+      "TMDX",
+      "TransMedics Group",
+      5487633561.89
+    ],
+    [
+      "HQY",
+      "HealthEquity",
+      5487633561.89
+    ],
+    [
+      "CRVL",
+      "CorVel Corp",
+      4341302291.77
+    ],
+    [
+      "MGNI",
+      "Magnite",
+      5487633561.89
+    ],
+    [
+      "STEP",
+      "StepStone Group",
+      3689124156.95
+    ],
+    [
+      "CSWI",
+      "CSW Industrials",
+      5487633561.89
+    ],
+    [
+      "BOOT",
+      "Boot Barn",
+      3963240962.96
+    ],
+    [
+      "COOP",
+      "Mr. Cooper Group",
+      5487633561.89
+    ],
+    [
+      "HLNE",
+      "Hamilton Lane",
+      4776282420.93
+    ],
+    [
+      "SPSC",
+      "SPS Commerce",
+      2814009578.48
+    ],
+    [
+      "MSGS",
+      "MSG Sports",
+      7527871037.84
+    ],
+    [
+      "PRVA",
+      "Privia Health",
+      3157154230.08
+    ],
+    [
+      "TBBK",
+      "Bancorp",
+      1826416608.76
+    ],
+    [
+      "IOSP",
+      "Innospec",
+      1916584346.81
+    ],
+    [
+      "KNSL",
+      "Kinsale Capital",
+      5487633561.89
+    ],
+    [
+      "SAIA",
+      "Saia Inc",
+      8602550536.4
+    ],
+    [
+      "MEDP",
+      "Medpace Holdings",
+      17749433009.85
+    ]
+  ]
+}
